@@ -1,0 +1,6202 @@
+{
+  "meta": {
+    "source_jar": "desktop-1.0.jar",
+    "game_build": "2022-12-18",
+    "locale": "zhs",
+    "counts": {
+      "cards": 423,
+      "cards_with_color": 369,
+      "relics": 195,
+      "relics_with_tier": 186,
+      "potions": 45,
+      "characters": 4,
+      "events": 54,
+      "blights": 13,
+      "monsters": 72,
+      "boss_keys": 9,
+      "achievement_keys": 46
+    }
+  },
+  "characters": {
+    "IRONCLAD": {
+      "name": "铁甲战士",
+      "pref_file": "STSDataVagabond",
+      "save_file": "IRONCLAD.autosave",
+      "beta_save_file": "IRONCLAD.autosaveBETA",
+      "starter_relic": "Burning Blood",
+      "base_hp": 80,
+      "base_energy": 3,
+      "base_orbs": 0,
+      "unlock_key": ""
+    },
+    "THE_SILENT": {
+      "name": "静默猎手",
+      "pref_file": "STSDataTheSilent",
+      "save_file": "THE_SILENT.autosave",
+      "beta_save_file": "THE_SILENT.autosaveBETA",
+      "starter_relic": "Ring of the Snake",
+      "base_hp": 70,
+      "base_energy": 3,
+      "base_orbs": 0,
+      "unlock_key": "The Silent"
+    },
+    "DEFECT": {
+      "name": "故障机器人",
+      "pref_file": "STSDataDefect",
+      "save_file": "DEFECT.autosave",
+      "beta_save_file": "DEFECT.autosaveBETA",
+      "starter_relic": "Cracked Core",
+      "base_hp": 75,
+      "base_energy": 3,
+      "base_orbs": 3,
+      "unlock_key": "Defect"
+    },
+    "WATCHER": {
+      "name": "观者",
+      "pref_file": "STSDataWatcher",
+      "save_file": "WATCHER.autosave",
+      "beta_save_file": "WATCHER.autosaveBETA",
+      "starter_relic": "PureWater",
+      "base_hp": 72,
+      "base_energy": 3,
+      "base_orbs": 0,
+      "unlock_key": "Watcher"
+    }
+  },
+  "character_unlock_keys": {
+    "The Silent": "静默猎手",
+    "Defect": "故障机器人",
+    "Watcher": "观者"
+  },
+  "cards": {
+    "A Thousand Cuts": {
+      "name": "凌迟",
+      "description": "你每打出一张牌，就对所有敌人造成 !M! 点伤害。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Accuracy": {
+      "name": "精准",
+      "description": "*小刀 造成的伤害增加 !M! 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Acrobatics": {
+      "name": "杂技",
+      "description": "抽 !M! 张牌。 丢弃 1 张牌。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Adaptation": {
+      "name": "猛虎下山",
+      "description": "每当你进入 愤怒 时，抽 !M! 张牌。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Adrenaline": {
+      "name": "肾上腺素",
+      "description": "获得 [G] 。 抽2张牌。 消耗 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "After Image": {
+      "name": "余像",
+      "description": "你每打出一张牌，都获得1点 格挡 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Aggregate": {
+      "name": "汇集",
+      "description": "你的抽牌堆中每有 !M! 张牌，获得一点 [B] 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "All For One": {
+      "name": "万物一心",
+      "description": "造成 !D! 点伤害。 将弃牌堆中所有0耗能的牌放入你的手牌。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "All Out Attack": {
+      "name": "全力攻击",
+      "description": "对所有敌人造成 !D! 点伤害。 丢弃一张随机手牌。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Allocate": {
+      "name": "分配",
+      "description": "获得 !M! 点 集中 。 失去1点 力量 。 失去1点 敏捷 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Alpha": {
+      "name": "阿尔法",
+      "description": "将一张 *贝塔 放入你的抽牌堆中。 消耗 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Amplify": {
+      "name": "增幅",
+      "description": "在这个回合，你的下一张 能力牌 会打出两次。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Anger": {
+      "name": "愤怒",
+      "description": "造成 !D! 点伤害。 在弃牌堆放入一张此牌的复制品。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Apotheosis": {
+      "name": "神化",
+      "description": "在本场战斗中 升级 你的所有牌。 消耗 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Armaments": {
+      "name": "武装",
+      "description": "获得 !B! 点 格挡 。 在本场战斗中 升级 手牌中的一张牌。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "AscendersBane": {
+      "name": "进阶之灾",
+      "description": "不能被打出 。 虚无 。 不能从牌组中移除。",
+      "color": "curses",
+      "color_label": "诅咒",
+      "type": "CURSE",
+      "type_label": "诅咒",
+      "rarity": "SPECIAL",
+      "rarity_label": "特殊"
+    },
+    "Auto Shields": {
+      "name": "自动护盾",
+      "description": "如果你没有格挡，获得 !B! 点 格挡 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "AwakenedStrike": {
+      "name": "DEPRECATED Awakened Strike",
+      "description": "造成 !D! 点伤害。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Axe Kick": {
+      "name": "下压踢",
+      "description": "造成 !D! 点伤害。 激发 你最右侧的充能球。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Backflip": {
+      "name": "后空翻",
+      "description": "获得 !B! 点 格挡 。 抽2张牌。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Backstab": {
+      "name": "背刺",
+      "description": "造成 !D! 点伤害。 固有 。 消耗 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Ball Lightning": {
+      "name": "球状闪电",
+      "description": "造成 !D! 点伤害。 生成 !M! 个 闪电 充能球。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Bandage Up": {
+      "name": "包扎",
+      "description": "回复 !M! 生命。 消耗 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Bane": {
+      "name": "灾祸",
+      "description": "造成 !D! 点伤害。 如果敌人有 中毒 状态 ，则再次造成 !D! 点伤害。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Barrage": {
+      "name": "弹幕齐射",
+      "description": "你每拥有一个充能球，造成 !D! 点伤害。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Barricade": {
+      "name": "壁垒",
+      "description": "格挡 不再在你的回合开始时消失。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Bash": {
+      "name": "痛击",
+      "description": "造成 !D! 点伤害。 给予 !M! 层 易伤 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "BASIC",
+      "rarity_label": "基础"
+    },
+    "Battle Trance": {
+      "name": "战斗专注",
+      "description": "抽 !M! 张牌。 你在这个回合内不能再抽任何牌。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "BattleHymn": {
+      "name": "战歌",
+      "description": "在每回合开始时，将一张 *惩恶 加入你的手牌。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Beam Cell": {
+      "name": "光束射线",
+      "description": "造成 !D! 点伤害。 给予 !M! 层 易伤 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "BecomeAlmighty": {
+      "name": "力大无穷",
+      "description": "获得 !M! 点 力量 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Berserk": {
+      "name": "狂暴",
+      "description": "获得 !M! 层 易伤 。 在每回合开始时获得 [R] 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Beta": {
+      "name": "贝塔",
+      "description": "将一张 *欧米伽 放入你的抽牌堆中。 消耗 。",
+      "color": "tempCards",
+      "color_label": "衍生",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "SPECIAL",
+      "rarity_label": "特殊"
+    },
+    "Biased Cognition": {
+      "name": "偏差认知",
+      "description": "获得 !M! 点 集中。 在每回合开始时，失去 1 点 集中 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "BigBrain": {
+      "name": "DEPRECATED Big Brain",
+      "description": "Draw 1 card. 保留 。 消耗 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Bite": {
+      "name": "噬咬",
+      "description": "造成 !D! 点伤害。 回复 !M! 点生命。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "SPECIAL",
+      "rarity_label": "特殊"
+    },
+    "Blade Dance": {
+      "name": "刀刃之舞",
+      "description": "增加 !M! 张 *小刀 到你的手牌。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Blasphemy": {
+      "name": "渎神",
+      "description": "进入 神格 。 在下回合死亡。 消耗 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Blaster": {
+      "name": "爆破射线",
+      "description": "对所有敌人造成 !D! 点伤害。 每拥有一个 充能球，获得 [B] 。 消耗 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Blessed": {
+      "name": "DEPRECATED Blessed",
+      "description": "Shuffle !M! *Miracles into your draw pile. 消耗 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Blind": {
+      "name": "致盲",
+      "description": "给予 !M! 层 虚弱 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Blizzard": {
+      "name": "暴雪",
+      "description": "对所有敌人造成你在本场战斗中 生成 过的 冰霜 充能球总数 !M! 倍的伤害。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Blood for Blood": {
+      "name": "以血还血",
+      "description": "你每在战斗中失去生命一次，这张牌的耗能就减少1 [R] 。 造成 !D! 点伤害。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Bloodletting": {
+      "name": "放血",
+      "description": "获得 [R] [R] 。 失去 3 点生命。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Bludgeon": {
+      "name": "重锤",
+      "description": "造成 !D! 点伤害。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Blur": {
+      "name": "残影",
+      "description": "获得 !B! 点 格挡 。 你的下一回合开始时 格挡 不会消失。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Body Slam": {
+      "name": "全身撞击",
+      "description": "造成你当前 格挡 值的伤害。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "BootSequence": {
+      "name": "启动流程",
+      "description": "获得 !B! 点 格挡 。 固有 。 消耗 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Bouncing Flask": {
+      "name": "弹跳药瓶",
+      "description": "随机给予敌人3层 中毒 !M! 次。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "BowlingBash": {
+      "name": "碰撞连击",
+      "description": "当前每有一名敌人，造成 !D! 点伤害。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Brilliance": {
+      "name": "光辉",
+      "description": "造成 !D! 点伤害。 额外造成本场战斗中获得的 真言 总层数的伤害。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "BrillianceAura": {
+      "name": "DEPRECATED Brilliance Aura",
+      "description": "Exhaust. At the start of your turn, draw 1 card. 保留 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Brutality": {
+      "name": "残暴",
+      "description": "在你的回合开始时，你失去1点生命，抽1张牌。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Buffer": {
+      "name": "缓冲",
+      "description": "阻止下一次你受到的生命值损伤。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Bullet Time": {
+      "name": "子弹时间",
+      "description": "你在本回合内不能再抽牌。你手牌中的所有牌在本回合的耗能变为0点。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Burn": {
+      "name": "灼伤",
+      "description": "不能被打出 。 在你的回合结束时，你受到2点伤害。",
+      "color": "status",
+      "color_label": "状态",
+      "type": "STATUS",
+      "type_label": "状态",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Burning Pact": {
+      "name": "燃烧契约",
+      "description": "消耗 1张牌。 抽 !M! 张牌。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Burst": {
+      "name": "爆发",
+      "description": "在这个回合，你打出的下一张技能牌会打出两次。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Calculated Gamble": {
+      "name": "计算下注",
+      "description": "丢弃所有手牌。 然后抽相同数量张牌。 消耗 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Calm": {
+      "name": "平静",
+      "description": "离开 平静 时，获得 [W] [W] 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Caltrops": {
+      "name": "铁蒺藜",
+      "description": "每当你被攻击时，对攻击者造成 !M! 点伤害。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Capacitor": {
+      "name": "扩容",
+      "description": "获得 !M! 个充能球栏位。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Carnage": {
+      "name": "残杀",
+      "description": "虚无 。 造成 !D! 点伤害。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "CarveReality": {
+      "name": "改造现实",
+      "description": "造成 !D! 点伤害。 将一张 *惩恶 加入你的手牌。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Catalyst": {
+      "name": "催化剂",
+      "description": "将一名敌人的 中毒 层数翻倍。 消耗 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Causality": {
+      "name": "因果始终",
+      "description": "抽牌直到将手牌抽满。 消耗 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Chaos": {
+      "name": "混沌",
+      "description": "生成 !M! 个随机充能球。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Chill": {
+      "name": "冰寒",
+      "description": "当前每有一名敌人，生成 !M! 个 冰霜 充能球。 消耗 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Choke": {
+      "name": "勒脖",
+      "description": "造成 !D! 点伤害。 你在这个回合内每打出一张牌，该名敌人都会失去 !M! 点生命。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Chrysalis": {
+      "name": "结茧",
+      "description": "在你的抽牌堆中加入 !M! 张随机技能牌。 他们 在本场战斗中耗能为0。 消耗 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Clarity": {
+      "name": "明晰",
+      "description": "检视你抽牌堆顶部的 !M! 张牌，将1张加入手牌。 消耗 另一张。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Clash": {
+      "name": "交锋",
+      "description": "只有在手牌每一张牌都是攻击牌时才能被打出。 造成 !D! 点伤害。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "CleanseEvil": {
+      "name": "扫除邪恶",
+      "description": "在你的手牌中加入 X 张 *惩恶 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "ClearTheMind": {
+      "name": "安宁",
+      "description": "保留 。 进入 平静 。 消耗 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Cleave": {
+      "name": "顺劈斩",
+      "description": "对所有敌人造成 !D! 点伤害。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Cloak And Dagger": {
+      "name": "斗篷与匕首",
+      "description": "获得 !B! 点 格挡 。 增加 !M! 张 *小刀 到你的手牌。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Clothesline": {
+      "name": "金刚臂",
+      "description": "造成 !D! 点伤害。 给予 !M! 层 虚弱 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Clumsy": {
+      "name": "笨拙",
+      "description": "不能被打出 。 虚无 。",
+      "color": "curses",
+      "color_label": "诅咒",
+      "type": "CURSE",
+      "type_label": "诅咒",
+      "rarity": "CURSE",
+      "rarity_label": "诅咒"
+    },
+    "Cold Snap": {
+      "name": "寒流",
+      "description": "造成 !D! 点伤害。 生成 !M! 个 冰霜 充能球。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Collect": {
+      "name": "收集",
+      "description": "在你的下X个回合开始时，增加一张 *奇迹+ 到你的手牌。 消耗 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Combust": {
+      "name": "自燃",
+      "description": "在你的回合结束时，你失去1点生命，对所有敌人造成 !M! 点伤害。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Compile Driver": {
+      "name": "编译冲击",
+      "description": "造成 !D! 点伤害。 你每有一种不同的 充能球 ，抽 !M! 张牌。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Concentrate": {
+      "name": "全神贯注",
+      "description": "丢弃 !M! 张牌。 获得 [G] [G] 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Conclude": {
+      "name": "结末",
+      "description": "对所有敌人造成 !D! 点伤害。 结束你的回合。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "ConjureBlade": {
+      "name": "聚能成刃",
+      "description": "将一张 *灭除之刃 放入你的抽牌堆中。 消耗 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Consecrate": {
+      "name": "供奉",
+      "description": "对所有敌人造成 !D! 点伤害。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Conserve Battery": {
+      "name": "充电",
+      "description": "获得 !B! 点 格挡 。 在下一回合获得 [B] 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Consume": {
+      "name": "耗尽",
+      "description": "获得 !M! 点 集中 。 失去 1 个充能球栏位。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Coolheaded": {
+      "name": "冷静头脑",
+      "description": "生成 1 个 冰霜 充能球。 抽 !M! 张牌。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Core Surge": {
+      "name": "核心电涌",
+      "description": "造成 !D! 点伤害。 获得 !M! 层 人工制品 。 消耗 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Corpse Explosion": {
+      "name": "尸爆术",
+      "description": "给予 !M! 层 中毒 。 当这名敌人死亡时，对所有敌人造成等于其最大生命值的伤害。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Corruption": {
+      "name": "腐化",
+      "description": "所有技能牌耗能变为0。 所有技能牌在被打出时被 消耗 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Creative AI": {
+      "name": "创造性AI",
+      "description": "在每回合开始时，增加一张随机 能力 牌到你的手牌。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Crescendo": {
+      "name": "渐强",
+      "description": "保留 。 进入 愤怒 。 消耗 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "CrescentKick": {
+      "name": "DEPRECATED Crescent Kick",
+      "description": "造成 !D! 点伤害。 If you have Vigor, gain [W] and draw 1 card.",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Crippling Poison": {
+      "name": "致残毒云",
+      "description": "给予所有敌人 !M! 层 中毒 和2层 虚弱 。 消耗 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "CrushJoints": {
+      "name": "粉碎关节",
+      "description": "造成 !D! 点伤害。 如果本场战斗中打出的上一张牌是技能牌，给予 !M! 层 易伤 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "CurseOfTheBell": {
+      "name": "铃铛的诅咒",
+      "description": "不能被打出 。 不能从牌组中移除。",
+      "color": "curses",
+      "color_label": "诅咒",
+      "type": "CURSE",
+      "type_label": "诅咒",
+      "rarity": "SPECIAL",
+      "rarity_label": "特殊"
+    },
+    "CutThroughFate": {
+      "name": "斩破命运",
+      "description": "造成 !D! 点伤害。 预见 !M! 。 抽1张牌。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Dagger Spray": {
+      "name": "匕首雨",
+      "description": "对所有敌人造成 !D! 点伤害两次。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Dagger Throw": {
+      "name": "投掷匕首",
+      "description": "造成 !D! 点伤害。 抽一张牌。 丢弃一张牌。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Dark Embrace": {
+      "name": "黑暗之拥",
+      "description": "每当有一张牌被 消耗 时， 抽1张牌。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Dark Shackles": {
+      "name": "黑暗镣铐",
+      "description": "让一名敌人在本回合内失去 !M! 点 力量 。 消耗 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Darkness": {
+      "name": "漆黑",
+      "description": "生成 !M! 个 黑暗 充能球。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Dash": {
+      "name": "冲刺",
+      "description": "获得 !B! 点 格挡 。 造成 !D! 点伤害。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Dazed": {
+      "name": "晕眩",
+      "description": "不能被打出 。 虚无 。",
+      "color": "status",
+      "color_label": "状态",
+      "type": "STATUS",
+      "type_label": "状态",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Deadly Poison": {
+      "name": "致命毒药",
+      "description": "给予 !M! 层 中毒 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Decay": {
+      "name": "腐朽",
+      "description": "不能被打出 。 在你的回合结束时，受到2点伤害。",
+      "color": "curses",
+      "color_label": "诅咒",
+      "type": "CURSE",
+      "type_label": "诅咒",
+      "rarity": "CURSE",
+      "rarity_label": "诅咒"
+    },
+    "DeceiveReality": {
+      "name": "欺瞒现实",
+      "description": "获得 !B! 点 格挡 。 将一张 *平安 加入你的手牌。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Deep Breath": {
+      "name": "深呼吸",
+      "description": "将你的弃牌堆洗牌后放入你的抽牌堆。 抽 !M! 张牌。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Defend_B": {
+      "name": "防御",
+      "description": "获得 !B! 点 格挡 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "BASIC",
+      "rarity_label": "基础"
+    },
+    "Defend_G": {
+      "name": "防御",
+      "description": "获得 !B! 点 格挡 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "BASIC",
+      "rarity_label": "基础"
+    },
+    "Defend_P": {
+      "name": "防御",
+      "description": "获得 !B! 点 格挡 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "BASIC",
+      "rarity_label": "基础"
+    },
+    "Defend_R": {
+      "name": "防御",
+      "description": "获得 !B! 点 格挡 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "BASIC",
+      "rarity_label": "基础"
+    },
+    "Deflect": {
+      "name": "偏折",
+      "description": "获得 !B! 点 格挡 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Defragment": {
+      "name": "碎片整理",
+      "description": "获得 !M! 点 集中 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Demon Form": {
+      "name": "恶魔形态",
+      "description": "在每回合开始时获得 !M! 点 力量 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "DeusExMachina": {
+      "name": "机械降神",
+      "description": "不能被打出 。 当你抽到这张牌时，在你的手牌中加入 !M! 张 *奇迹 ，然后 消耗 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "DevaForm": {
+      "name": "天人形态",
+      "description": "虚无 。 在你的回合开始时获得 [W] ，每回合增加 !M! 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Devotion": {
+      "name": "虔信",
+      "description": "在你的回合开始时，获得 !M! 层 真言 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Die Die Die": {
+      "name": "死吧死吧死吧",
+      "description": "对所有敌人造成 !D! 点伤害。 消耗 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Disarm": {
+      "name": "缴械",
+      "description": "使敌人失去 !M! 点 力量 。 消耗 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Discipline": {
+      "name": "DEPRECATED 戒律",
+      "description": "如果你在回合结束时有未使用的 [W] ，则在下一回合额外抽相应张数的牌。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Discovery": {
+      "name": "发现",
+      "description": "从3张随机牌中选择1张加入你的手牌。这张牌在本回合耗能变为0。 消耗 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Distraction": {
+      "name": "声东击西",
+      "description": "增加一张随机技能牌到你的手牌。 这张牌在本回合耗能变为0。 消耗 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Dodge and Roll": {
+      "name": "闪躲翻滚",
+      "description": "获得 !B! 点 格挡 。 在下一回合获得 !B! 点 格挡 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Doom and Gloom": {
+      "name": "愁云惨淡",
+      "description": "对所有敌人造成 !D! 点伤害。 生成 !M! 个 黑暗 充能球。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Doppelganger": {
+      "name": "双重存在",
+      "description": "下一回合，抽X张牌，获得X [G] 。 消耗 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Double Energy": {
+      "name": "双倍能量",
+      "description": "将你的 能量 翻倍。 消耗 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Double Tap": {
+      "name": "双发",
+      "description": "在这个回合，你打出的下一张攻击牌会打出两次。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Doubt": {
+      "name": "疑虑",
+      "description": "不能被打出 。 在你的回合结束时，获得1层 虚弱 。",
+      "color": "curses",
+      "color_label": "诅咒",
+      "type": "CURSE",
+      "type_label": "诅咒",
+      "rarity": "CURSE",
+      "rarity_label": "诅咒"
+    },
+    "Dramatic Entrance": {
+      "name": "闪亮登场",
+      "description": "固有 。 对所有敌人造成 !D! 点伤害。 消耗 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Dropkick": {
+      "name": "飞身踢",
+      "description": "造成 !D! 点伤害。 如果敌人有 易伤 状态 ， 获得 [R] 并且 抽1张牌。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Dual Wield": {
+      "name": "双持",
+      "description": "将你手牌中的一张 攻击 或 能力 牌复制一张。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Dualcast": {
+      "name": "双重释放",
+      "description": "激发 你最右侧的充能球2次。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "BASIC",
+      "rarity_label": "基础"
+    },
+    "Echo Form": {
+      "name": "回响形态",
+      "description": "你每回合打出的第一张牌会打出两次。 虚无 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Electrodynamics": {
+      "name": "电动力学",
+      "description": "闪电 充能球现在会击中所有敌人。 生成 !M! 个 闪电 充能球。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "EmptyBody": {
+      "name": "化体为空",
+      "description": "获得 !B! 点 格挡 。 退出当前 姿态 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "EmptyFist": {
+      "name": "化拳为空",
+      "description": "造成 !D! 点伤害。 退出当前 姿态 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "EmptyMind": {
+      "name": "化智为空",
+      "description": "抽 !M! 张牌。 退出当前 姿态 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Endless Agony": {
+      "name": "无尽苦痛",
+      "description": "造成 !D! 点伤害。 每当你抽到这张牌，都增加一张其复制品到你的手牌。 消耗 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Energy Pulse": {
+      "name": "能量波动",
+      "description": "获得你当前 能量 的 格挡 值。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Enlightenment": {
+      "name": "开悟",
+      "description": "在这个回合，你当前手牌中所有牌的耗能降低到1。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Entrench": {
+      "name": "巩固",
+      "description": "将你当前的 格挡 翻倍。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Envenom": {
+      "name": "涂毒",
+      "description": "每有一次攻击造成未被格挡的伤害，就给予1层 中毒 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Eruption": {
+      "name": "暴怒",
+      "description": "造成 !D! 点伤害。 进入 愤怒 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "BASIC",
+      "rarity_label": "基础"
+    },
+    "Escape Plan": {
+      "name": "逃脱计划",
+      "description": "抽1张牌。 如果抽到的是技能牌，获得 !B! 点 格挡 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Establishment": {
+      "name": "确立基础",
+      "description": "每当有卡牌被 保留 时，将其在本场战斗的耗能减少 !M! 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Evaluate": {
+      "name": "评估",
+      "description": "获得 !B! 点 格挡 。 在你的抽牌堆中加入一张 *洞见 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Eviscerate": {
+      "name": "内脏切除",
+      "description": "你在这个回合内每丢弃一张牌，耗能就减少1 [G] 。 造成 !D! 点伤害三次。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Evolve": {
+      "name": "进化",
+      "description": "每当你抽到一张 状态牌 时，抽 !M! 张牌。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Exhume": {
+      "name": "发掘",
+      "description": "选择一张已 消耗 的牌，将其放入你的手牌。 消耗 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Experienced": {
+      "name": "DEPRECATED Experienced",
+      "description": "Gain !B! Block for each Upgraded card in your hand.",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Expertise": {
+      "name": "独门技术",
+      "description": "抽牌直到你的手牌有 !M! 张牌。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Expunger": {
+      "name": "灭除之刃",
+      "description": "造成 !D! 点伤害 X 次。",
+      "color": "tempCards",
+      "color_label": "衍生",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "SPECIAL",
+      "rarity_label": "特殊"
+    },
+    "FTL": {
+      "name": "超越光速",
+      "description": "造成 !D! 点伤害。 如果你在这回合打出的牌数少于 !M! 张，抽一张牌。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "FameAndFortune": {
+      "name": "名利双收",
+      "description": "获得 !M! 金币。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Fasting": {
+      "name": "DEPRECATED",
+      "description": "DEPRECATED",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Fasting2": {
+      "name": "斋戒",
+      "description": "获得 !M! 点 力量 。 获得 !M! 敏捷 。 每回合开始时少获得1 [W] 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "FearNoEvil": {
+      "name": "不惧妖邪",
+      "description": "造成 !D! 点伤害。 如果目标敌人的意图是攻击，则进入 平静 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Feed": {
+      "name": "狂宴",
+      "description": "造成 !D! 点伤害。 斩杀 时，永久获得 !M! 点最大生命。 消耗 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Feel No Pain": {
+      "name": "无惧疼痛",
+      "description": "每当有一张牌被 消耗 时， 获得 !M! 点 格挡 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Fiend Fire": {
+      "name": "恶魔之焰",
+      "description": "消耗 所有手牌。 每张被 消耗 的牌造成 !D! 点伤害。 消耗 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Finesse": {
+      "name": "妙计",
+      "description": "获得 !B! 点 格挡 。 抽1张牌。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Finisher": {
+      "name": "终结技",
+      "description": "你在这个回合内每打出过一张攻击牌，就造成一次 !D! 点伤害。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Fire Breathing": {
+      "name": "火焰吐息",
+      "description": "每当你抽到一张 状态牌 或 诅咒 牌时，对所有敌人造成 !M! 点伤害。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Fission": {
+      "name": "裂变",
+      "description": "移除所有 充能球 ，每移除一个充能球获得 [B] 并抽 !M! 张牌 。 消耗 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Flame Barrier": {
+      "name": "火焰屏障",
+      "description": "获得 !B! 点 格挡 。 你在这个回合每受到一次攻击，都对攻击者造成 !M! 点伤害。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "FlameMastery": {
+      "name": "DEPRECATED Flame Mastery",
+      "description": "Gain !M! Strength.",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Flare": {
+      "name": "DEPRECATED Flare",
+      "description": "Deal !D! damage to ALL enemies. Wrath: Gain [W] [W] .",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Flash of Steel": {
+      "name": "亮剑",
+      "description": "造成 !D! 点伤害。 抽1张牌。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Flechettes": {
+      "name": "飞镖",
+      "description": "手牌中每有一张技能牌，造成 !D! 点伤害。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Flex": {
+      "name": "活动肌肉",
+      "description": "获得 !M! 点 力量 。 你的回合结束时，失去 !M! 点 力量 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Flick": {
+      "name": "DEPRECATED 轻弹",
+      "description": "造成 !D! 点伤害。 当一名敌人被 *轻弹 3 次时，将额外受到 !M! 点伤害。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Flicker": {
+      "name": "DEPRECATED Flicker",
+      "description": "造成 !D! 点伤害。 If this kills the enemy, return this card to your hand.",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Flow": {
+      "name": "DEPRECATED Flow",
+      "description": "When you play an Attack, gain 1 temporary Dexterity. When you play a Skill, gain 1 temporary Strength.",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "FlowState": {
+      "name": "DEPRECATED 流转",
+      "description": "愤怒 ：进入 平静 。 平静 ：进入 愤怒 。 消耗 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "FlurryOfBlows": {
+      "name": "疾风连击",
+      "description": "造成 !D! 点伤害。 你每次转换 姿态 时，将这张牌从弃牌堆放回你的手牌。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Flux Capacitor": {
+      "name": "通量电容器",
+      "description": "将所有充能球替换为 等离子 充能球。 消耗 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Flying Knee": {
+      "name": "飞膝",
+      "description": "造成 !D! 点伤害。 在下一回合获得 [G] 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "FlyingSleeves": {
+      "name": "流云飞袖",
+      "description": "保留 。 造成 !D! 点伤害两次。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "FollowUp": {
+      "name": "追击",
+      "description": "造成 !D! 点伤害。 如果本场战斗中打出的上一张牌是攻击牌，获得 [W] 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Footwork": {
+      "name": "灵动步法",
+      "description": "获得 !M! 点 敏捷 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Force Field": {
+      "name": "力场",
+      "description": "你在本场战斗中每打出一张能力牌，耗能就减少1 [B] 。 获得 !B! 点 格挡 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "ForeignInfluence": {
+      "name": "他山之石",
+      "description": "从3张任意颜色的攻击牌中选择1张加入你的手牌。 消耗 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Forethought": {
+      "name": "预谋",
+      "description": "将手牌中的一张牌放到抽牌堆的底部。 并且这张牌在被打出之前，耗能变为0。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "FuryAura": {
+      "name": "DEPRECATED Fury Aura",
+      "description": "Gain !M! temporary Strength. At the start of your turn, gain 1 temporary Strength. Retains.",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Fusion": {
+      "name": "聚变",
+      "description": "生成 !M! 个 等离子 充能球。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Gash": {
+      "name": "爪击",
+      "description": "造成 !D! 点伤害。 在本场战斗中所有 爪击 牌的伤害增加 !M! 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Genetic Algorithm": {
+      "name": "遗传算法",
+      "description": "获得 !B! 点 格挡 。 每打出一次，这张牌在本局游戏中的格挡值永久性增加 !M! 。 消耗 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Ghostly": {
+      "name": "灵体",
+      "description": "获得1层 无实体 。 消耗 。 虚无 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "SPECIAL",
+      "rarity_label": "特殊"
+    },
+    "Ghostly Armor": {
+      "name": "幽灵铠甲",
+      "description": "虚无 。 获得 !B! 点 格挡 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Glacier": {
+      "name": "冰川",
+      "description": "获得 !B! 点 格挡 。 生成 !M! 个 冰霜 充能球。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Glass Knife": {
+      "name": "玻璃刀刃",
+      "description": "造成 !D! 点伤害两次。 这张牌每被打出一次，在本场战斗中其基础伤害减少2。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Go for the Eyes": {
+      "name": "眼部攻击",
+      "description": "造成 !D! 点伤害。 如果目标敌人的意图是攻击，则给予其 !M! 层 虚弱 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Good Instincts": {
+      "name": "优秀直觉",
+      "description": "获得 !B! 点 格挡 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Grand Finale": {
+      "name": "华丽收场",
+      "description": "只有当抽牌堆中没有牌时才能打出。 对所有敌人造成 !D! 点伤害。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Halt": {
+      "name": "停顿",
+      "description": "获得 !B! 点 格挡 。 愤怒 ：获得 !M! 点额外格挡。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "HandOfGreed": {
+      "name": "贪婪之手",
+      "description": "造成 !D! 点伤害。 斩杀 时，获得 !M! 金币。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Havoc": {
+      "name": "破灭",
+      "description": "打出抽牌堆顶部的牌，将其 消耗 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Headbutt": {
+      "name": "头槌",
+      "description": "造成 !D! 点伤害。 将弃牌堆中的一张牌放到抽牌堆的顶部。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Heatsinks": {
+      "name": "散热片",
+      "description": "你每打出一张能力牌，抽 !M! 张牌。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Heavy Blade": {
+      "name": "重刃",
+      "description": "造成 !D! 点伤害。 力量 在 重刃 上发挥 !M! 倍效果。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Heel Hook": {
+      "name": "足跟勾",
+      "description": "造成 !D! 点伤害。 如果敌人有 虚弱 状态 ， 获得 [G] 并且 抽1张牌。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Hello World": {
+      "name": "你好，世界",
+      "description": "在你的回合开始时，增加一张随机普通牌到你的手牌。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Hemokinesis": {
+      "name": "御血术",
+      "description": "失去 !M! 点生命。 造成 !D! 点伤害。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Hide": {
+      "name": "躲藏",
+      "description": "You cannot lose HP until the start of your next turn. 消耗 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Hologram": {
+      "name": "全息影像",
+      "description": "获得 !B! 点 格挡 。 将弃牌堆中的一张牌放入你的手牌。 消耗 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Hyperbeam": {
+      "name": "超能光束",
+      "description": "对所有敌人造成 !D! 点伤害。 失去 !M! 点 集中 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Immolate": {
+      "name": "燔祭",
+      "description": "对所有敌人造成 !D! 点伤害。 将一张 *灼伤 放入你的弃牌堆中。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Impatience": {
+      "name": "急躁",
+      "description": "如果你的手牌中没有攻击牌，抽 !M! 张牌。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Impervious": {
+      "name": "岿然不动",
+      "description": "获得 !B! 点 格挡 。 消耗 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Indignation": {
+      "name": "义愤填膺",
+      "description": "愤怒 ：给予所有敌人 !M! 层 易伤 。 否则，进入 愤怒 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Infernal Blade": {
+      "name": "地狱之刃",
+      "description": "增加一张随机攻击牌到你的手牌。 这张牌在本回合耗能变为0。 消耗 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Infinite Blades": {
+      "name": "无限刀刃",
+      "description": "在你的回合开始时，增加一张 *小刀 到你的手牌。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Inflame": {
+      "name": "燃烧",
+      "description": "获得 !M! 点 力量 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Injury": {
+      "name": "受伤",
+      "description": "不能被打出 。",
+      "color": "curses",
+      "color_label": "诅咒",
+      "type": "CURSE",
+      "type_label": "诅咒",
+      "rarity": "CURSE",
+      "rarity_label": "诅咒"
+    },
+    "InnerPeace": {
+      "name": "内心宁静",
+      "description": "平静 ： 抽 !M! 张牌。 否则，进入 平静 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Insight": {
+      "name": "洞见",
+      "description": "保留 。 抽 !M! 张牌。 消耗 。",
+      "color": "tempCards",
+      "color_label": "衍生",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "SPECIAL",
+      "rarity_label": "特殊"
+    },
+    "Intimidate": {
+      "name": "威吓",
+      "description": "给予所有敌人 !M! 层 虚弱 。 消耗 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Iron Wave": {
+      "name": "铁斩波",
+      "description": "获得 !B! 点 格挡 。 造成 !D! 点伤害。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "J.A.X.": {
+      "name": "J.A.X.",
+      "description": "失去 3 点生命。 获得 !M! 点 力量 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "SPECIAL",
+      "rarity_label": "特殊"
+    },
+    "Jack Of All Trades": {
+      "name": "花样百出",
+      "description": "增加 !M! 张随机无色牌到你的手牌。 消耗 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Judgement": {
+      "name": "审判",
+      "description": "如果目标敌人的生命值小于等于 !M! 点， 则将其生命值变为0。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Juggernaut": {
+      "name": "势不可当",
+      "description": "每当你获得 格挡 时， 对随机一名敌人造成 !M! 点伤害。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "JustLucky": {
+      "name": "幸运一击",
+      "description": "预见 !M! 。 获得 !B! 点 格挡 。 造成 !D! 点伤害。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Leap": {
+      "name": "飞跃",
+      "description": "获得 !B! 点 格挡 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Leg Sweep": {
+      "name": "扫腿",
+      "description": "给予 !M! 层 虚弱 . 获得 !B! 点 格挡 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "LessonLearned": {
+      "name": "勤学精进",
+      "description": "造成 !D! 点伤害。 斩杀 时， 升级 你牌组中的一张随机牌。 消耗 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "LetFateDecide": {
+      "name": "DEPRECATED Let Fate Decide",
+      "description": "Play the top X cards of your draw pile. If X is 3 or more, Retain X cards.",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "LikeWater": {
+      "name": "如水",
+      "description": "在你的回合结束时，如果你处于 平静 ， 则获得 !M! 点 格挡 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Limit Break": {
+      "name": "突破极限",
+      "description": "将你的 力量 翻倍。 消耗 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "LiveForever": {
+      "name": "永生不死",
+      "description": "获得 !M! 层 *多层护甲 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Lockon": {
+      "name": "瞄准靶心",
+      "description": "造成 !D! 点伤害。 给予敌人 !M! 回合 跟踪锁定 效果。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Loop": {
+      "name": "循环",
+      "description": "在你的回合开始时，使用你最右侧的1个充能球的被动能力。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Machine Learning": {
+      "name": "机器学习",
+      "description": "在每回合开始时额外抽 !M! 张牌。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Madness": {
+      "name": "疯狂",
+      "description": "你手牌中一张随机牌在本场战斗中耗能变为0。 消耗 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Magnetism": {
+      "name": "磁力",
+      "description": "在每回合开始时，增加一张随机无色牌到你的手牌。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Malaise": {
+      "name": "萎靡",
+      "description": "敌人失去X点 力量 ，给予X层 虚弱 。 消耗 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Master of Strategy": {
+      "name": "战略大师",
+      "description": "抽 !M! 张牌。 消耗 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "MasterReality": {
+      "name": "操控现实",
+      "description": "所有在战斗中临时增加的牌将被 升级 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Masterful Stab": {
+      "name": "精巧刺击",
+      "description": "造成 !D! 点伤害。 你每次受到伤害，这张牌的耗能增加1。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Mastery": {
+      "name": "精通",
+      "description": "每当你试图将 姿态 转换为你当前的 姿态 时，获得 [B] 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Mayhem": {
+      "name": "乱战",
+      "description": "在你的回合开始时，打出你抽牌堆顶部的牌。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Meditate": {
+      "name": "冥想",
+      "description": "将弃牌堆中的一张牌放入你的手牌，并将其 保留 。 进入 平静 。 结束你的回合。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Melter": {
+      "name": "熔化",
+      "description": "去除一名敌人的所有 格挡 值。 造成 !D! 点伤害。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "MentalFortress": {
+      "name": "心灵堡垒",
+      "description": "每当你转换 姿态 时，获得 !M! 点 格挡 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Metallicize": {
+      "name": "金属化",
+      "description": "在你的回合结束时，获得 !M! 点 格挡 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Metamorphosis": {
+      "name": "羽化",
+      "description": "在你的抽牌堆中加入 !M! 张随机攻击牌。 他们 在本场战斗中耗能为0。 消耗 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Metaphysics": {
+      "name": "DEPRECATED",
+      "description": "DEPRECATED",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Meteor Strike": {
+      "name": "陨石打击",
+      "description": "造成 !D! 点伤害。 生成 !M! 个 等离子 充能球。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Mind Blast": {
+      "name": "心灵震慑",
+      "description": "固有 。 造成你抽牌堆中剩余牌数的伤害。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Miracle": {
+      "name": "奇迹",
+      "description": "保留 。 获得 [W] 。 消耗 。",
+      "color": "tempCards",
+      "color_label": "衍生",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "SPECIAL",
+      "rarity_label": "特殊"
+    },
+    "Multi-Cast": {
+      "name": "多重释放",
+      "description": "激发 你最右侧的充能球X次。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Necronomicurse": {
+      "name": "死灵诅咒",
+      "description": "不能被打出 。 这个 诅咒 无法逃脱。",
+      "color": "curses",
+      "color_label": "诅咒",
+      "type": "CURSE",
+      "type_label": "诅咒",
+      "rarity": "SPECIAL",
+      "rarity_label": "特殊"
+    },
+    "Neutralize": {
+      "name": "中和",
+      "description": "造成 !D! 点伤害。 给予 !M! 层 虚弱 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "BASIC",
+      "rarity_label": "基础"
+    },
+    "Night Terror": {
+      "name": "夜魇",
+      "description": "选择一张牌， 在下一回合，将 !M! 份这张牌的复制品放入你的手牌中。 消耗 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Nirvana": {
+      "name": "涅槃",
+      "description": "你每次 预见 时，获得 !M! 点 格挡 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Normality": {
+      "name": "凡庸",
+      "description": "不能被打出 。 在手牌中时，你在此回合无法打出3张以上牌。",
+      "color": "curses",
+      "color_label": "诅咒",
+      "type": "CURSE",
+      "type_label": "诅咒",
+      "rarity": "CURSE",
+      "rarity_label": "诅咒"
+    },
+    "Noxious Fumes": {
+      "name": "毒雾",
+      "description": "在你的回合开始时，给予所有敌人 !M! 层 中毒 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Offering": {
+      "name": "祭品",
+      "description": "失去 6 点生命。 获得 [R] [R] 。 抽 !M! 张牌。 消耗 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Omega": {
+      "name": "欧米伽",
+      "description": "在你的回合结束时，对所有敌人造成 !M! 点伤害。",
+      "color": "tempCards",
+      "color_label": "衍生",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "SPECIAL",
+      "rarity_label": "特殊"
+    },
+    "Omniscience": {
+      "name": "通晓万物",
+      "description": "选择你抽牌堆中的一张牌。 将这张牌打出两次然后将其 消耗 。 消耗 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Outmaneuver": {
+      "name": "抢占先机",
+      "description": "下一回合 获得 [G] [G] 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Pain": {
+      "name": "疼痛",
+      "description": "不能被打出 。 当在手牌中时，每打出一张其他牌，失去1生命。",
+      "color": "curses",
+      "color_label": "诅咒",
+      "type": "CURSE",
+      "type_label": "诅咒",
+      "rarity": "CURSE",
+      "rarity_label": "诅咒"
+    },
+    "PalmThatRestrains": {
+      "name": "DEPRECATED Restraining Palm",
+      "description": "造成 !D! 点伤害。 Apply !M! Weak.",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Panacea": {
+      "name": "万能药",
+      "description": "获得 !M! 层 人工制品 。 消耗 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Panache": {
+      "name": "神气制胜",
+      "description": "你每在同个回合内打出5张牌，就对所有敌人造成 !M! 点伤害。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "PanicButton": {
+      "name": "应急按钮",
+      "description": "获得 !B! 点 格挡 。 你在接下来 !M! 回合内无法再从卡牌中获得格挡。 消耗 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Parasite": {
+      "name": "寄生",
+      "description": "不能被打出 。 如果这张牌在你的牌组中被转化或移除，你失去3点最大生命。",
+      "color": "curses",
+      "color_label": "诅咒",
+      "type": "CURSE",
+      "type_label": "诅咒",
+      "rarity": "CURSE",
+      "rarity_label": "诅咒"
+    },
+    "PathToVictory": {
+      "name": "点穴",
+      "description": "给予 !M! 层 *印记 。 所有拥有 *印记 的敌人，失去与层数相等的生命。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Peace": {
+      "name": "和睦",
+      "description": "保留 。 所有敌人失去 !M! 力量 1回合。 消耗 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Perfected Strike": {
+      "name": "完美打击",
+      "description": "造成 !D! 点伤害。 你每有一张名字中有 打击 的牌，伤害+2。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "PerfectedForm": {
+      "name": "DEPRECATED Perfected Form",
+      "description": "If you have entered all basic Stances this turn, enter Divinity. 消耗 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Perseverance": {
+      "name": "坚韧",
+      "description": "保留 。 获得 !B! 点 格挡 。 每当这张牌被 保留 时，将其在本场战斗的格挡增加 !M! 点。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Phantasmal Killer": {
+      "name": "幻影杀手",
+      "description": "在你的下个回合，你所有的攻击伤害翻倍。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "PiercingWail": {
+      "name": "尖啸",
+      "description": "所有敌人失去 !M! 力量 1回合。 消耗 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Poisoned Stab": {
+      "name": "带毒刺击",
+      "description": "造成 !D! 点伤害。 给予 !M! 层 中毒 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Polymath": {
+      "name": "DEPRECATED Polymath",
+      "description": "Enter Calm or Wrath. 消耗 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Pommel Strike": {
+      "name": "剑柄打击",
+      "description": "造成 !D! 点伤害。 抽 !M! 张牌。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Power Through": {
+      "name": "硬撑",
+      "description": "增加2张 *伤口 到你的手牌。 获得 !B! 点 格挡 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Pray": {
+      "name": "祈祷",
+      "description": "获得 !M! 层 真言 。 在你的抽牌堆中加入1张 *洞见 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Predator": {
+      "name": "猎杀者",
+      "description": "造成 !D! 点伤害。 在下一回合多抽2张牌。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Prediction": {
+      "name": "DEPRECATED Prediction",
+      "description": "Gain !B! Block at the start of your next turn.",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Prepared": {
+      "name": "早有准备",
+      "description": "抽 !M! 张牌。 丢弃 !M! 张牌。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Pride": {
+      "name": "傲慢",
+      "description": "固有 。 消耗 。 你的回合结束时，在抽牌堆顶部加入一张这张牌的复制品。",
+      "color": "curses",
+      "color_label": "诅咒",
+      "type": "CURSE",
+      "type_label": "诅咒",
+      "rarity": "SPECIAL",
+      "rarity_label": "特殊"
+    },
+    "Prostrate": {
+      "name": "五体投地",
+      "description": "获得 !M! 层 真言 。 获得 !B! 点 格挡 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Protect": {
+      "name": "护身",
+      "description": "保留 。 获得 !B! 点 格挡 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Pummel": {
+      "name": "连续拳",
+      "description": "造成 !D! 点伤害 !M! 次。 消耗 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Punishment": {
+      "name": "DEPRECATED Punishment",
+      "description": "Enter Punishment Stance.",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Purity": {
+      "name": "净化",
+      "description": "从手牌中选择最多 !M! 张牌 消耗 。 消耗 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Quick Slash": {
+      "name": "快斩",
+      "description": "造成 !D! 点伤害。 抽 1 张牌。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Rage": {
+      "name": "狂怒",
+      "description": "打出此牌后，你在这个回合内每打出一张攻击牌，获得 !M! 格挡 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Ragnarok": {
+      "name": "诸神之黄昏",
+      "description": "随机对敌人造成 !D! 点伤害 !M! 次。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Rainbow": {
+      "name": "彩虹",
+      "description": "生成 闪电 、 冰霜 、 黑暗 充能球各一个。 消耗 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Rampage": {
+      "name": "暴走",
+      "description": "造成 !D! 点伤害。 这张牌每被打出一次，在本场战斗中其伤害增加 !M! 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "ReachHeaven": {
+      "name": "立地升天",
+      "description": "造成 !D! 点伤害。 在你的抽牌堆中加入1张 *以暴易暴 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Reaper": {
+      "name": "死亡收割",
+      "description": "对所有敌人造成 !D! 点伤害。未被 格挡 的伤害将回复你的生命。 消耗 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Reboot": {
+      "name": "重启",
+      "description": "将你所有未消耗的牌重新洗牌放入抽牌堆。 抽 !M! 张牌。 消耗 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Rebound": {
+      "name": "弹回",
+      "description": "造成 !D! 点伤害。 你在这个回合打出的下一张牌将会被放置到抽牌堆的顶部。 （只限会移入弃牌堆的牌）",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Reckless Charge": {
+      "name": "无谋冲锋",
+      "description": "造成 !D! 点伤害。 将一张 *晕眩 放入你的抽牌堆中。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Recycle": {
+      "name": "回收",
+      "description": "消耗 一张牌。 获得与其耗能相等的 [B] 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Redo": {
+      "name": "递归",
+      "description": "激发 你最右侧的充能球。 然后 生成 一个刚才被 激发 的充能球。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Reflex": {
+      "name": "本能反应",
+      "description": "不能被打出 。 如果这张牌从你的手牌中被丢弃，抽 !M! 张牌。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Regret": {
+      "name": "悔恨",
+      "description": "不能被打出 。 在你的回合结束时，失去相当于手牌数量的生命。",
+      "color": "curses",
+      "color_label": "诅咒",
+      "type": "CURSE",
+      "type_label": "诅咒",
+      "rarity": "CURSE",
+      "rarity_label": "诅咒"
+    },
+    "Reinforced Body": {
+      "name": "硬化机体",
+      "description": "获得 !B! 点 格挡 X 次。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Reprogram": {
+      "name": "重编程",
+      "description": "失去 !M! 点 集中 。 获得!M!点 力量 。 获得!M!点 敏捷 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "RetreatingHand": {
+      "name": "DEPRECATED Retreating Hand",
+      "description": "Ethereal. 获得 !B! 点 格挡 。 If the previous card played was an Attack, return this card to your hand.",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Retribution": {
+      "name": "DEPRECATED Retribution",
+      "description": "Whenever you lose HP, gain !M! Vigor.",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Riddle With Holes": {
+      "name": "千穿百刺",
+      "description": "造成 !D! 点伤害5次。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Rip and Tear": {
+      "name": "狂乱撕扯",
+      "description": "随机对敌人造成 !D! 点伤害 !M! 次。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "RitualDagger": {
+      "name": "仪式匕首",
+      "description": "造成 !D! 点伤害。 斩杀 时，它在本局游戏中的伤害永久性增加 !M! 。 消耗 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "SPECIAL",
+      "rarity_label": "特殊"
+    },
+    "Rupture": {
+      "name": "撕裂",
+      "description": "每当你从一张牌中失去生命时，获得 !M! 点 力量 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Sadistic Nature": {
+      "name": "残虐天性",
+      "description": "每当你对一名敌人造成负面 状态 ，使对方受到 !M! 点伤害。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Safety": {
+      "name": "平安",
+      "description": "保留 。 获得 !B! 点 格挡 。 消耗 。",
+      "color": "tempCards",
+      "color_label": "衍生",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "SPECIAL",
+      "rarity_label": "特殊"
+    },
+    "Sanctity": {
+      "name": "圣洁",
+      "description": "获得 !B! 点 格挡 。 如果本场战斗中打出的上一张牌是技能牌，抽 !M! 张牌。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "SandsOfTime": {
+      "name": "时之沙",
+      "description": "保留 。 造成 !D! 点伤害。 每当这张牌被 保留 时，将其在本场战斗的耗能减少1。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "SashWhip": {
+      "name": "腰带抽打",
+      "description": "造成 !D! 点伤害。 如果本场战斗中打出的上一张牌是攻击牌，给予 !M! 层 虚弱 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Scrape": {
+      "name": "刮削",
+      "description": "造成 !D! 伤害。 抽 !M! 张牌。 丢弃抽到的牌中耗能不为0的牌。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Scrawl": {
+      "name": "潦草急就",
+      "description": "抽牌直到将手牌抽满。 消耗 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Searing Blow": {
+      "name": "灼热攻击",
+      "description": "造成 !D! 点伤害。 能被多次 升级 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Second Wind": {
+      "name": "重振精神",
+      "description": "消耗 手牌中所有非攻击牌，每张获得 !B! 点 格挡 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Secret Technique": {
+      "name": "秘密技法",
+      "description": "从抽牌堆中选择一张技能牌放入你的手牌。 消耗 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Secret Weapon": {
+      "name": "秘密武器",
+      "description": "从抽牌堆中选择一张攻击牌放入你的手牌。 消耗 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Seeing Red": {
+      "name": "盛怒",
+      "description": "获得 [R] [R] 。 消耗 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Seek": {
+      "name": "搜寻",
+      "description": "从抽牌堆中选择 !M! 张牌放入你的手牌。 消耗 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Self Repair": {
+      "name": "自我修复",
+      "description": "在战斗结束时，回复 !M! 点生命。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Sentinel": {
+      "name": "哨卫",
+      "description": "获得 !B! 点 格挡 。 如果这张牌被 消耗 ， 获得 [R] [R] 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Serenity": {
+      "name": "DEPRECATED 宁静",
+      "description": "在 平静 中时，所有生命值损失减少 !M! 点。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Setup": {
+      "name": "部署",
+      "description": "将手牌中的一张牌放到抽牌堆的顶部。 并且在其被打出之前，其耗能变为0。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Sever Soul": {
+      "name": "断魂斩",
+      "description": "消耗 手牌中所有非攻击牌。 造成 !D! 点伤害。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Shame": {
+      "name": "羞耻",
+      "description": "不能被打出 。 在你的回合结束时，获得1层 脆弱 。",
+      "color": "curses",
+      "color_label": "诅咒",
+      "type": "CURSE",
+      "type_label": "诅咒",
+      "rarity": "CURSE",
+      "rarity_label": "诅咒"
+    },
+    "Shield": {
+      "name": "DEPRECATED Shield",
+      "description": "获得 !B! 点 格挡 。 保留 。 消耗 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Shiv": {
+      "name": "小刀",
+      "description": "造成 !D! 点伤害。 消耗 。",
+      "color": "tempCards",
+      "color_label": "衍生",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "SPECIAL",
+      "rarity_label": "特殊"
+    },
+    "Shockwave": {
+      "name": "震荡波",
+      "description": "给予所有敌人 !M! 层 虚弱 和 易伤 。 消耗 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Shrug It Off": {
+      "name": "耸肩无视",
+      "description": "获得 !B! 点 格挡 。 抽1张牌。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "SignatureMove": {
+      "name": "招牌技",
+      "description": "只有当这张牌是你手中唯一的一张攻击牌时才可以被打出。 造成 !D! 点伤害。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Skewer": {
+      "name": "串刺",
+      "description": "造成 !D! 点伤害X次。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Skim": {
+      "name": "快速检索",
+      "description": "抽 !M! 张牌。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Slice": {
+      "name": "切割",
+      "description": "造成 !D! 点伤害。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Slimed": {
+      "name": "黏液",
+      "description": "消耗 。",
+      "color": "status",
+      "color_label": "状态",
+      "type": "STATUS",
+      "type_label": "状态",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Smite": {
+      "name": "惩恶",
+      "description": "保留 。 造成 !D! 点伤害。 消耗 。",
+      "color": "tempCards",
+      "color_label": "衍生",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "SPECIAL",
+      "rarity_label": "特殊"
+    },
+    "SoothingAura": {
+      "name": "DEPRECATED Soothing Aura",
+      "description": "Apply !M! Weak. At the start of your turn, apply 1 Weak to a random enemy. 保留 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "SpiritShield": {
+      "name": "精神护盾",
+      "description": "你每有一张手牌，获得 !M! 点 格挡 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Spot Weakness": {
+      "name": "观察弱点",
+      "description": "如果一名敌人的意图是攻击，你获得 !M! 点 力量 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Stack": {
+      "name": "堆栈",
+      "description": "获得与你当前弃牌堆中牌数相等的 格挡 值。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Static Discharge": {
+      "name": "静电释放",
+      "description": "每当你受到未被格挡的攻击伤害时， 生成 !M! 个 闪电 充能球。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Steam": {
+      "name": "蒸汽护壁",
+      "description": "获得 !B! 点 格挡 。 这张牌每被打出一次，它在本场战斗中的基础 格挡 下降1。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Steam Power": {
+      "name": "超频",
+      "description": "抽 !M! 张牌。 将一张 *灼伤 放入你的弃牌堆中。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "StepAndStrike": {
+      "name": "跨步打击",
+      "description": "你在本回合每转换一次 姿态 ，这张牌在本回合的耗能减少1。 获得 !B! 点 格挡 。 造成 !D! 点伤害。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Storm": {
+      "name": "雷暴",
+      "description": "你每打出一张能力牌， 生成 1 个 闪电 充能球。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Storm of Steel": {
+      "name": "钢铁风暴",
+      "description": "丢弃所有手牌。 每丢弃一张牌，在你的手牌中增加一张 *小刀 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Streamline": {
+      "name": "精简改良",
+      "description": "造成 !D! 点伤害。 这张牌每被打出一次，它在本场战斗中的耗能减少 !M! 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Strike_B": {
+      "name": "打击",
+      "description": "造成 !D! 点伤害。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "BASIC",
+      "rarity_label": "基础"
+    },
+    "Strike_G": {
+      "name": "打击",
+      "description": "造成 !D! 点伤害。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "BASIC",
+      "rarity_label": "基础"
+    },
+    "Strike_P": {
+      "name": "打击",
+      "description": "造成 !D! 点伤害。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "BASIC",
+      "rarity_label": "基础"
+    },
+    "Strike_R": {
+      "name": "打击",
+      "description": "造成 !D! 点伤害。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "BASIC",
+      "rarity_label": "基础"
+    },
+    "Study": {
+      "name": "研习",
+      "description": "在你的回合结束时，在你的抽牌堆中加入一张 *洞见 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "SublimeSlice": {
+      "name": "DEPRECATED Sublime Slice",
+      "description": "造成 !D! 点伤害。 Enter a random Stance.",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Sucker Punch": {
+      "name": "突然一拳",
+      "description": "造成 !D! 点伤害。 给予 !M! 层 虚弱 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Sunder": {
+      "name": "分离",
+      "description": "造成 !D! 点伤害。 如果这张牌杀死了敌人，则获得 [B] [B] [B] 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Survey": {
+      "name": "DEPRECATED Survey",
+      "description": "获得 !B! 点 格挡 。 Gain !M! Vigor.",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Survivor": {
+      "name": "生存者",
+      "description": "获得 !B! 点 格挡 。 丢弃一张牌。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "BASIC",
+      "rarity_label": "基础"
+    },
+    "Sweeping Beam": {
+      "name": "扫荡射线",
+      "description": "对所有敌人造成 !D! 点伤害。 抽 !M! 张牌。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Swift Strike": {
+      "name": "迅捷打击",
+      "description": "造成 !D! 点伤害。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Swipe": {
+      "name": "DEPRECATED Swipe",
+      "description": "造成 !D! 点伤害。 Deal half this damage to all other enemies.",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Swivel": {
+      "name": "旋身",
+      "description": "获得 !B! 点 格挡 。 你打出的下一张攻击牌耗能变为0。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Sword Boomerang": {
+      "name": "飞剑回旋镖",
+      "description": "随机对敌人造成 !D! 点伤害 !M! 次。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Tactician": {
+      "name": "战术大师",
+      "description": "不能被打出 。 如果这张牌从你的手牌中被丢弃，获得 [G] 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "TalkToTheHand": {
+      "name": "以手拒之",
+      "description": "造成 !D! 点伤害。 每当目标敌人受到攻击时，你获得 !M! 点格挡。 消耗 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Tantrum": {
+      "name": "发泄",
+      "description": "造成 !D! 点伤害 !M! 次。 进入 愤怒 。 将这张牌放入你的抽牌堆。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Tempest": {
+      "name": "暴风雨",
+      "description": "生成 X 个 闪电 充能球。 消耗 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Terror": {
+      "name": "恐怖",
+      "description": "给予99层 易伤 。 消耗 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "The Bomb": {
+      "name": "炸弹",
+      "description": "在3回合结束后，对所有敌人造成 !M! 点伤害。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Thinking Ahead": {
+      "name": "深谋远虑",
+      "description": "抽2张牌，然后将手牌中的一张牌放到你抽牌堆的顶端。 消耗 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "ThirdEye": {
+      "name": "天眼",
+      "description": "获得 !B! 点 格挡 。 预见 !M! 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "ThroughViolence": {
+      "name": "以暴易暴",
+      "description": "保留 。 造成 !D! 点伤害。 消耗 。",
+      "color": "tempCards",
+      "color_label": "衍生",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "SPECIAL",
+      "rarity_label": "特殊"
+    },
+    "Thunder Strike": {
+      "name": "雷霆打击",
+      "description": "你在本场战斗中每 生成 过 一个 闪电 充能球，随机造成一次 !D! 点伤害。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Thunderclap": {
+      "name": "闪电霹雳",
+      "description": "对所有敌人造成 !D! 点伤害，给予1层 易伤 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Thwack": {
+      "name": "DEPRECATED Thwack",
+      "description": "造成 !D! 点伤害。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Tools of the Trade": {
+      "name": "必备工具",
+      "description": "在你的回合开始时，抽1张牌，丢弃1张牌。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Torrent": {
+      "name": "DEPRECATED Torrent",
+      "description": "Deal !D! damage to ALL enemies !M! times. 消耗 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Transcendence": {
+      "name": "超凡脱俗",
+      "description": "升级 手牌中所有 保留 牌。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Transmutation": {
+      "name": "转化",
+      "description": "在你的手牌中加入 X 张随机无色牌。 它们在本回合的耗能变为0。 消耗 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Trip": {
+      "name": "绊倒",
+      "description": "给予 !M! 层 易伤 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "True Grit": {
+      "name": "坚毅",
+      "description": "获得 !B! 点 格挡 。 消耗 一张随机手牌。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Truth": {
+      "name": "真知",
+      "description": "保留 。 造成 !D! 点伤害。 抽 !M! 张牌。 消耗 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Turbo": {
+      "name": "内核加速",
+      "description": "获得 [B] [B] 。 将一张 *虚空 放入你的弃牌堆中。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Twin Strike": {
+      "name": "双重打击",
+      "description": "造成 !D! 点伤害两次。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Underhanded Strike": {
+      "name": "隐秘打击",
+      "description": "造成 !D! 点伤害。 如果你在这回合丢弃过牌，获得 [G] [G] 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Undo": {
+      "name": "均衡",
+      "description": "获得 !B! 点 格挡 。 在本回合 保留 你的手牌。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Unload": {
+      "name": "乾坤一掷",
+      "description": "造成 !D! 点伤害。 丢弃所有非攻击牌。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Unraveling": {
+      "name": "彻悟",
+      "description": "从左至右打出你手牌中的所有牌。需要选择目标的牌将随机选择目标。 消耗 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Uppercut": {
+      "name": "上勾拳",
+      "description": "造成 !D! 点伤害。 给予 !M! 层 虚弱 。 给予 !M! 层 易伤 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Vault": {
+      "name": "腾跃",
+      "description": "在本回合结束后，额外获得一回合。 结束你的回合。 消耗 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Vengeance": {
+      "name": "怒火中烧",
+      "description": "在你的下个回合开始时，进入 愤怒 并抽 !M! 张牌。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Venomology": {
+      "name": "炼制药水",
+      "description": "获得一瓶随机药水。 消耗 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Vigilance": {
+      "name": "警惕",
+      "description": "获得 !B! 点 格挡 。 进入 平静 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "BASIC",
+      "rarity_label": "基础"
+    },
+    "Violence": {
+      "name": "暴力",
+      "description": "随机将你抽牌堆中 !M! 张攻击牌加入你的手牌。 消耗 。",
+      "color": "colorless",
+      "color_label": "无色",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Void": {
+      "name": "虚空",
+      "description": "不能被打出 。 抽到这张牌时失去1点能量。 虚无 。",
+      "color": "status",
+      "color_label": "状态",
+      "type": "STATUS",
+      "type_label": "状态",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Wallop": {
+      "name": "当头棒喝",
+      "description": "造成 !D! 点伤害。 获得与所造成的未被格挡的伤害相等的 格挡 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Warcry": {
+      "name": "战吼",
+      "description": "抽 !M! 张牌。 将手牌中的一张牌放到你的抽牌堆顶部。 消耗 。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "WardAura": {
+      "name": "DEPRECATED Ward Aura",
+      "description": "获得 !B! 点 格挡 。 At the start of your turn, gain !M! Block. 保留 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "WaveOfTheHand": {
+      "name": "摆手",
+      "description": "在本回合，你每次获得 格挡 时，给予所有敌人 !M! 层 虚弱 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "WaveOfTheHand2": {
+      "name": "DEPRECATED",
+      "description": "DEPRECATED",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Weave": {
+      "name": "迂回",
+      "description": "造成 !D! 点伤害。 你每次 预见 时，将这张牌从弃牌堆放回你的手牌。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Well Laid Plans": {
+      "name": "计划妥当",
+      "description": "在你的回合结束时， 保留 最多 !M! 张牌。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "WheelKick": {
+      "name": "回环踢",
+      "description": "造成 !D! 点伤害。 抽 !M! 张牌。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Whirlwind": {
+      "name": "旋风斩",
+      "description": "对所有敌人造成 !D! 点伤害X次。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "White Noise": {
+      "name": "白噪声",
+      "description": "增加一张随机能力牌到你的手牌。 这张牌在本回合耗能变为0。 消耗 。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Wild Strike": {
+      "name": "狂野打击",
+      "description": "造成 !D! 点伤害。 将一张 *伤口 放入你的抽牌堆中。",
+      "color": "red",
+      "color_label": "铁甲战士(红)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "WindmillStrike": {
+      "name": "旋转打击",
+      "description": "保留 。 造成 !D! 点伤害。 每当这张牌被 保留 时，将其在本场战斗的伤害增加 !M! 点。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "ATTACK",
+      "type_label": "攻击",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Windup": {
+      "name": "DEPRECATED Windup",
+      "description": "造成 !D! 点伤害。 Gain !M! Vigor.",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Wireheading": {
+      "name": "先见之明",
+      "description": "在你的回合开始时， 预见 !M! 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Wisdom": {
+      "name": "睿智",
+      "description": "保留 。 抽 !M! 张牌。 消耗 。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "Wish": {
+      "name": "许愿",
+      "description": "选择：获得 !B! 层 多层护甲 、 !D! 点 力量 、 或 !M! 金币 。 消耗 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Worship": {
+      "name": "敬拜",
+      "description": "获得 !M! 层 真言 。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Wound": {
+      "name": "伤口",
+      "description": "不能被打出 。",
+      "color": "status",
+      "color_label": "状态",
+      "type": "STATUS",
+      "type_label": "状态",
+      "rarity": "COMMON",
+      "rarity_label": "普通"
+    },
+    "Wraith Form v2": {
+      "name": "幽魂形态",
+      "description": "获得 !M! 层 无实体 。 在每回合结束时失去1点 敏捷 。",
+      "color": "green",
+      "color_label": "静默猎手(绿)",
+      "type": "POWER",
+      "type_label": "能力",
+      "rarity": "RARE",
+      "rarity_label": "稀有"
+    },
+    "Wrath": {
+      "name": "愤怒",
+      "description": "造成和受到双倍攻击伤害。",
+      "color": "other",
+      "color_label": "其他",
+      "type": "",
+      "type_label": "",
+      "rarity": "",
+      "rarity_label": ""
+    },
+    "WreathOfFlame": {
+      "name": "火焰纹",
+      "description": "你的下一张攻击牌造成 !M! 点额外伤害。",
+      "color": "purple",
+      "color_label": "观者(紫)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "UNCOMMON",
+      "rarity_label": "罕见"
+    },
+    "Writhe": {
+      "name": "苦恼",
+      "description": "不能被打出 。 固有 。",
+      "color": "curses",
+      "color_label": "诅咒",
+      "type": "CURSE",
+      "type_label": "诅咒",
+      "rarity": "CURSE",
+      "rarity_label": "诅咒"
+    },
+    "Zap": {
+      "name": "电击",
+      "description": "生成 !M! 个 闪电 充能球。",
+      "color": "blue",
+      "color_label": "故障机器人(蓝)",
+      "type": "SKILL",
+      "type_label": "技能",
+      "rarity": "BASIC",
+      "rarity_label": "基础"
+    }
+  },
+  "relics": {
+    "Akabeko": {
+      "name": "赤牛",
+      "description": "你在每场战斗中的第一次攻击造成 点额外伤害",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Anchor": {
+      "name": "锚",
+      "description": "每场战斗开始时获得 点 格挡 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Ancient Tea Set": {
+      "name": "古茶具套装",
+      "description": "到达休息处后的下一场战斗开始时获得 [E] [E] 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Art of War": {
+      "name": "孙子兵法",
+      "description": "如果你在回合中不打出任何 攻击牌 ，在下一回合得到一点额外 [E] 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Astrolabe": {
+      "name": "星盘",
+      "description": "拾起时，选择 3 张牌进行 变化 ，然后将这些牌 升级 。选择3张牌",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Bag of Marbles": {
+      "name": "弹珠袋",
+      "description": "在每场战斗开始时，给予所有敌人 层 易伤 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Bag of Preparation": {
+      "name": "准备背包",
+      "description": "在每场战斗开始时，额外抽 张牌。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Bird Faced Urn": {
+      "name": "鸟面瓮",
+      "description": "每当你打出一张 能力牌 ，回复 点生命。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Black Blood": {
+      "name": "黑暗之血",
+      "description": "替换 燃烧之血 。在战斗结束时，回复 点生命。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Black Star": {
+      "name": "黑星",
+      "description": "精英 敌人在被打败时多掉落一件 遗物 。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Blood Vial": {
+      "name": "小血瓶",
+      "description": "在每场战斗开始时，回复 点生命。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Bloody Idol": {
+      "name": "鲜血神像",
+      "description": "每当你获得 金币 时，回复 点生命。",
+      "tier": "SPECIAL",
+      "tier_label": "事件/特殊"
+    },
+    "Blue Candle": {
+      "name": "蓝蜡烛",
+      "description": "可以打出原本 不能被打出 的 诅咒牌 ， 打出 诅咒牌 会让你失去 点生命并将其 消耗 。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Boot": {
+      "name": "发条靴",
+      "description": "每当你造成小于等于 点未被格挡的 攻击 伤害时，将伤害提升为 5 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Bottled Flame": {
+      "name": "瓶装火焰",
+      "description": "拾起时，选择一张 攻击牌 。在每场战斗开始时，这张牌会出现在手牌中。选择一张牌 在每场战斗开始时，将 放入你的手牌。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Bottled Lightning": {
+      "name": "瓶装闪电",
+      "description": "拾起时，选择一张 技能牌 。在每场战斗开始时，这张牌会出现在手牌中。选择一张牌 在每场战斗开始时，将 放入你的手牌。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Bottled Tornado": {
+      "name": "瓶装旋风",
+      "description": "拾起时，选择一张 能力牌 。在每场战斗开始时，这张牌会出现在手牌中。选择一张牌 在每场战斗开始时，将 放入你的手牌。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Brimstone": {
+      "name": "硫磺",
+      "description": "在你的每个回合开始时，你获得 点 力量 ，所有敌人也获得 力量。",
+      "tier": "SHOP",
+      "tier_label": "商店"
+    },
+    "Bronze Scales": {
+      "name": "铜制鳞片",
+      "description": "在每场战斗开始时，获得 点 荆棘 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Burning Blood": {
+      "name": "燃烧之血",
+      "description": "在战斗结束时，回复 点生命。",
+      "tier": "STARTER",
+      "tier_label": "初始"
+    },
+    "Busted Crown": {
+      "name": "破碎金冠",
+      "description": "在卡牌奖励画面，可供选择的牌数减少 2 张。在每回合开始时获得 [E] 。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Cables": {
+      "name": "镀金缆线",
+      "description": "你最右侧的充能球会额外触发一次被动效果。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Calipers": {
+      "name": "外卡钳",
+      "description": "在你的回合开始时，不再失去所有 格挡 ，而是失去 点 格挡 。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Calling Bell": {
+      "name": "召唤铃铛",
+      "description": "获得一个独特的 诅咒 和 3 件 遗物 。铃铛鸣响……跳过奖励关闭",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "CaptainsWheel": {
+      "name": "舵盘",
+      "description": "在你的第三回合开始时，获得 点 格挡 。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Cauldron": {
+      "name": "大锅",
+      "description": "拾起时，制作 5 瓶随机药水。咕嘟咕嘟咕噜……！",
+      "tier": "SHOP",
+      "tier_label": "商店"
+    },
+    "Centennial Puzzle": {
+      "name": "百年积木",
+      "description": "你在每场战斗中第一次损伤生命时，抽 张牌。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "CeramicFish": {
+      "name": "陶瓷小鱼",
+      "description": "每次你往自己的牌组中加入一张卡牌时，获得 金币 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Chameleon Ring": {
+      "name": "变色龙戒指",
+      "description": "你可以在休息处 制作药水。",
+      "tier": "",
+      "tier_label": "其他"
+    },
+    "Champion Belt": {
+      "name": "冠军腰带",
+      "description": "每当你给予 易伤 时，同时给予 层 虚弱 。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Charon's Ashes": {
+      "name": "卡戎之灰",
+      "description": "每当你 消耗 一张牌，对所有敌人造成 点伤害。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Chemical X": {
+      "name": "化学物X",
+      "description": "耗能为 X 的牌的效果数值增加 点。",
+      "tier": "SHOP",
+      "tier_label": "商店"
+    },
+    "Circlet": {
+      "name": "头环",
+      "description": "多多益善。",
+      "tier": "SPECIAL",
+      "tier_label": "事件/特殊"
+    },
+    "CloakClasp": {
+      "name": "斗篷扣",
+      "description": "在你的回合结束时，每有一张手牌获得 点 格挡 。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "ClockworkSouvenir": {
+      "name": "齿轮工艺品",
+      "description": "每场战斗开始时，获得 1 层 人工制品 。",
+      "tier": "SHOP",
+      "tier_label": "商店"
+    },
+    "Coffee Dripper": {
+      "name": "咖啡滤杯",
+      "description": "。 你无法再在休息处 休息 。在每回合开始时获得 [E]",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Cracked Core": {
+      "name": "破损核心",
+      "description": "在每场战斗开始时， 生成 1 个 闪电 充能球。",
+      "tier": "STARTER",
+      "tier_label": "初始"
+    },
+    "CultistMask": {
+      "name": "邪教徒头套",
+      "description": "你觉得自己有开腔的欲望。@咔！@ @咔咔！@",
+      "tier": "SPECIAL",
+      "tier_label": "事件/特殊"
+    },
+    "Cursed Key": {
+      "name": "诅咒钥匙",
+      "description": "你每次打开一个非Boss宝箱，都会获得一张 诅咒 。在每回合开始时获得 [E] 。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Damaru": {
+      "name": "手摇鼓",
+      "description": "在你的回合开始时，获得 层 真言 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Darkstone Periapt": {
+      "name": "黑石护符",
+      "description": "每当你获得一张 诅咒 ，将你的最大生命值提高",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "DataDisk": {
+      "name": "数据磁盘",
+      "description": "在每场战斗开始时，获得 点 集中 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Dead Branch": {
+      "name": "枯木树枝",
+      "description": "每当你 消耗 一张牌，增加一张随机卡牌到你的手牌。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Derp Rock": {
+      "name": "Derp Rock",
+      "description": "At the start of each turn，获得 Charge. (Cannot be removed or transformed.)",
+      "tier": "",
+      "tier_label": "其他"
+    },
+    "Discerning Monocle": {
+      "name": "鉴识单片眼镜",
+      "description": "商人所有商品的卖价降低 20%",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Dodecahedron": {
+      "name": "DEPRECATED符文十二面体",
+      "description": "在你生命值为满时，每回合开始时获得 [E] 。",
+      "tier": "",
+      "tier_label": "其他"
+    },
+    "DollysMirror": {
+      "name": "多利之镜",
+      "description": "拾起时，从你的牌组中选择一张牌进行复制。选择1张牌复制。",
+      "tier": "SHOP",
+      "tier_label": "商店"
+    },
+    "Dream Catcher": {
+      "name": "捕梦网",
+      "description": "每当你 休息 时，可以增加一张牌到你的牌组。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Du-Vu Doll": {
+      "name": "毒巫娃娃",
+      "description": "你的牌组中每有一张 诅咒 牌，你在战斗开始时就额外获得 点 力量 。 你没有 诅咒 牌。 你有 张 诅咒 牌。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Ectoplasm": {
+      "name": "灵体外质",
+      "description": "你不能再获得任何 金币 。在回合开始时获得 [E] 。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Emotion Chip": {
+      "name": "情感芯片",
+      "description": "在每回合开始时，如果你在之前回合受到过伤害，则触发所有充能球的被动效果。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Empty Cage": {
+      "name": "空鸟笼",
+      "description": "拾起时，选择移除牌组中的 2 张牌。选择2张牌移除。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Enchiridion": {
+      "name": "英雄宝典",
+      "description": "每场战斗开始时增加一张随机 能力牌 到你的手牌，这张牌在第一回合的耗能变为 0 。",
+      "tier": "SPECIAL",
+      "tier_label": "事件/特殊"
+    },
+    "Eternal Feather": {
+      "name": "永恒羽毛",
+      "description": "你牌组中每有 张牌，当你进入休息处时就会回复 点生命。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "FaceOfCleric": {
+      "name": "牧师的脸",
+      "description": "每场战斗后你的最大生命值增加 1 。",
+      "tier": "SPECIAL",
+      "tier_label": "事件/特殊"
+    },
+    "FossilizedHelix": {
+      "name": "螺类化石",
+      "description": "阻止你在每场战斗中第一次受到的生命值损伤。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Frozen Egg 2": {
+      "name": "冻结之蛋",
+      "description": "每当你获得 能力牌 时，将其 升级 。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Frozen Eye": {
+      "name": "冻结之眼",
+      "description": "现在观看 抽牌堆 时，卡牌将按顺序排列。",
+      "tier": "SHOP",
+      "tier_label": "商店"
+    },
+    "FrozenCore": {
+      "name": "冻结核心",
+      "description": "替换 破损核心 。 如果你在你的回合结束时还有空余的充能球栏位， 生成 1 个 冰霜 充能球。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Fusion Hammer": {
+      "name": "融合之锤",
+      "description": "。 你无法再在休息处锻造升级卡牌。在每回合开始时获得 [E]",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Gambling Chip": {
+      "name": "赌博筹码",
+      "description": "在每场战斗开始时，丢弃任意张牌，然后抽相同数量张牌。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Ginger": {
+      "name": "生姜",
+      "description": "你不会再被 虚弱 。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Girya": {
+      "name": "壶铃",
+      "description": "你现在能在休息处获得 力量 。（最多3次）",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Golden Idol": {
+      "name": "金神像",
+      "description": "敌人掉落的 金币 增加 25% 。",
+      "tier": "SPECIAL",
+      "tier_label": "事件/特殊"
+    },
+    "GoldenEye": {
+      "name": "黄金眼",
+      "description": "你每次 预见 时，额外 预见 张牌。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Gremlin Horn": {
+      "name": "地精之角",
+      "description": "每当有一名敌人死亡，获得 [E] 并抽 1 张牌。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "GremlinMask": {
+      "name": "地精容貌",
+      "description": "在每场战斗开始时，你拥有 1 层 虚弱 。",
+      "tier": "SPECIAL",
+      "tier_label": "事件/特殊"
+    },
+    "HandDrill": {
+      "name": "手钻",
+      "description": "每当你突破敌人的 格挡 时，给予其 2 层 易伤 。",
+      "tier": "SHOP",
+      "tier_label": "商店"
+    },
+    "Happy Flower": {
+      "name": "开心小花",
+      "description": "每 个回合，获得 [E] 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "HolyWater": {
+      "name": "圣水",
+      "description": "在每场战斗开始时，将 3 张 奇迹 放入你的手牌。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "HornCleat": {
+      "name": "船夹板",
+      "description": "在你的第二回合开始时，获得 点 格挡 。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "HoveringKite": {
+      "name": "悬浮风筝",
+      "description": "你在每回合第一次弃牌时，获得 [E] 。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Ice Cream": {
+      "name": "冰淇淋",
+      "description": "多余的能量可以留到下一回合。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Incense Burner": {
+      "name": "香炉",
+      "description": "每 6 回合，获得 1 层 无实体 。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "InkBottle": {
+      "name": "墨水瓶",
+      "description": "你每打出 10 张牌，抽 1 张牌。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Inserter": {
+      "name": "机械臂",
+      "description": "每 2 回合，获得 1 个充能球栏位。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Juzu Bracelet": {
+      "name": "佛珠手链",
+      "description": "你在 ? 房间中不会再遭遇常规战斗。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Kunai": {
+      "name": "苦无",
+      "description": "你每在同一回合内打出 张 攻击牌 ，获得 点 敏捷 。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Lantern": {
+      "name": "灯笼",
+      "description": "在每场战斗的第一回合获得 [E] 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Lee's Waffle": {
+      "name": "李家华夫饼",
+      "description": "拾起时，将你的最大生命值提升 点，并回复所有生命。",
+      "tier": "SHOP",
+      "tier_label": "商店"
+    },
+    "Letter Opener": {
+      "name": "开信刀",
+      "description": "你每在同一回合内打出 3 张技能牌，对所有敌人造成 点伤害。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Living Blade": {
+      "name": "活刀刃",
+      "description": "You can get any number of any card。",
+      "tier": "",
+      "tier_label": "其他"
+    },
+    "Lizard Tail": {
+      "name": "蜥蜴尾巴",
+      "description": "当你要被杀死时，免死并回复到最大生命值的 50% （仅能起效一次）。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Magic Flower": {
+      "name": "魔法花",
+      "description": "战斗中的回复效果提升 50% 。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Mango": {
+      "name": "芒果",
+      "description": "拾起时，将你的最大生命值提升",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Mark of Pain": {
+      "name": "痛楚印记",
+      "description": "每回合开始获得 [R] 。在战斗开始时，将 2 张 伤口 放入你的抽牌堆。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Mark of the Bloom": {
+      "name": "绽放印记",
+      "description": "你无法再回复生命。",
+      "tier": "SPECIAL",
+      "tier_label": "事件/特殊"
+    },
+    "Matryoshka": {
+      "name": "套娃",
+      "description": "你接下来打开的 2 个宝箱内会有 2 件 遗物 。 （Boss宝箱除外）你接下来打开的 1 个宝箱内会有 2 件 遗物 。 （Boss宝箱除外）这件遗物的效果已经被用完。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "MawBank": {
+      "name": "巨口储蓄罐",
+      "description": "每攀爬一层楼层获得 金币 。 一旦在商店中花费 金币 就会失效。这件遗物已经失效。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "MealTicket": {
+      "name": "餐券",
+      "description": "每当你进入商店房间时，回复 点生命。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Meat on the Bone": {
+      "name": "带骨肉",
+      "description": "如果你在战斗结束时生命值等于或低于 50% ，回复 点生命。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Medical Kit": {
+      "name": "医药箱",
+      "description": "可以打出原本 不能被打出 的 状态牌 。 打出 状态牌 会将其 消耗 。",
+      "tier": "SHOP",
+      "tier_label": "商店"
+    },
+    "Melange": {
+      "name": "美琅脂",
+      "description": "你每次将抽牌堆洗牌时， 预见 。",
+      "tier": "SHOP",
+      "tier_label": "商店"
+    },
+    "Membership Card": {
+      "name": "会员卡",
+      "description": "所有商品打折 50% ！",
+      "tier": "SHOP",
+      "tier_label": "商店"
+    },
+    "Mercury Hourglass": {
+      "name": "水银沙漏",
+      "description": "在你的回合开始时，对所有敌人造成 点伤害。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Molten Egg 2": {
+      "name": "熔火之蛋",
+      "description": "每当你获得 攻击牌 时，将其 升级 。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Mummified Hand": {
+      "name": "干瘪之手",
+      "description": "你每打出一张 能力牌 ，手牌中就有一张随机牌在这个回合耗能变为 0 。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "MutagenicStrength": {
+      "name": "突变之力",
+      "description": "在每场战斗开始时获得 点 力量 ，在你的第一个回合结束时失去 点 力量。",
+      "tier": "SPECIAL",
+      "tier_label": "事件/特殊"
+    },
+    "Necronomicon": {
+      "name": "死灵之书",
+      "description": "你每回合打出的第一张耗能大于等于 的 攻击牌 将被打出两次。当你拾起这件遗物时，被 诅咒 。 的 攻击牌 将被打出两次。",
+      "tier": "SPECIAL",
+      "tier_label": "事件/特殊"
+    },
+    "NeowsBlessing": {
+      "name": "涅奥的悲恸",
+      "description": "接下来 3 场战斗中的敌人将只有 1 点生命。这个祝福已经耗尽。",
+      "tier": "SPECIAL",
+      "tier_label": "事件/特殊"
+    },
+    "Nilry's Codex": {
+      "name": "尼利的宝典",
+      "description": "在每回合结束时，你可以从 3 张随机牌中选择 1 张，随机洗入你的抽牌堆。",
+      "tier": "SPECIAL",
+      "tier_label": "事件/特殊"
+    },
+    "Ninja Scroll": {
+      "name": "忍术卷轴",
+      "description": "每场战斗开始时，手牌中增加 张 小刀 。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Nloth's Gift": {
+      "name": "恩洛斯的礼物",
+      "description": "使你在怪物奖励中遇见稀有牌的几率变为 三倍 。",
+      "tier": "SPECIAL",
+      "tier_label": "事件/特殊"
+    },
+    "NlothsMask": {
+      "name": "恩洛斯的饥饿的脸",
+      "description": "你打开的下一个非Boss宝箱将是空的。",
+      "tier": "SPECIAL",
+      "tier_label": "事件/特殊"
+    },
+    "Nuclear Battery": {
+      "name": "核能电池",
+      "description": "在每场战斗开始时， 生成 1 个 等离子 充能球。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Nullstone Periapt": {
+      "name": "Nullstone Periapt",
+      "description": "Negate the next Debuff you receive from an enemy. Recharges in 10 turns。",
+      "tier": "",
+      "tier_label": "其他"
+    },
+    "Nunchaku": {
+      "name": "双节棍",
+      "description": "你每打出 张 攻击牌 ，获得 [E] 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Odd Mushroom": {
+      "name": "奇怪蘑菇",
+      "description": "当你有 易伤 状态时，受到的额外伤害从 50% 下降为 25% 。",
+      "tier": "SPECIAL",
+      "tier_label": "事件/特殊"
+    },
+    "Oddly Smooth Stone": {
+      "name": "意外光滑的石头",
+      "description": "在每场战斗开始时，获得 点 敏捷 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Old Coin": {
+      "name": "古钱币",
+      "description": "拾起时，获得 300 金币 。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Omamori": {
+      "name": "御守",
+      "description": "抵消你下 2 次获得的 诅咒 。抵消你下一次获得的 诅咒 。这件遗物已经耗尽。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "OrangePellets": {
+      "name": "橙色药丸",
+      "description": "你每在同一回合内打出 能力牌 、 攻击牌 和 技能牌 各一张，移除你身上的所有负面效果。",
+      "tier": "SHOP",
+      "tier_label": "商店"
+    },
+    "Orichalcum": {
+      "name": "奥利哈钢",
+      "description": "如果你在回合结束时没有任何 格挡 ，获得 点 格挡 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Ornamental Fan": {
+      "name": "精致折扇",
+      "description": "你每在同一回合内打出 3 张 攻击牌 ，就获得 点 格挡 。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Orrery": {
+      "name": "星系仪",
+      "description": "选择 5 张牌加入你的牌组。知识！",
+      "tier": "SHOP",
+      "tier_label": "商店"
+    },
+    "Pandora's Box": {
+      "name": "潘多拉的魔盒",
+      "description": "变化 所有“打击”和“防御”牌。潘多拉的魔盒已经打开了……",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Pantograph": {
+      "name": "缩放仪",
+      "description": "在Boss战开始时，回复 点生命。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Paper Crane": {
+      "name": "纸鹤",
+      "description": "有 虚弱 状态的敌人造成的伤害降低 40% 而非 25% 。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Paper Frog": {
+      "name": "纸蛙",
+      "description": "有 易伤 状态的敌人受到的伤害增加 75% 而非 50%。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Peace Pipe": {
+      "name": "宁静烟斗",
+      "description": "现在你可以在休息处移除你牌组中的牌。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Pear": {
+      "name": "梨子",
+      "description": "拾起时，将你的最大生命值提升",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Pen Nib": {
+      "name": "钢笔尖",
+      "description": "你每打出的第 10 张 攻击牌 将会造成双倍伤害。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Philosopher's Stone": {
+      "name": "贤者之石",
+      "description": "在每回合开始时获得 [E] 。 所有敌人初始获得 点 力量 。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Pocketwatch": {
+      "name": "怀表",
+      "description": "若你在某个回合打出的牌少于等于 3 张，则在你的下个回合开始时额外抽 3 张牌。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Potion Belt": {
+      "name": "药水腰带",
+      "description": "拾起时，获得 2 个药水栏位。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Prayer Wheel": {
+      "name": "转经轮",
+      "description": "普通敌人多掉落一次卡牌奖励。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "PreservedInsect": {
+      "name": "昆虫标本",
+      "description": "精英战中的敌人生命减少 % 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "PrismaticShard": {
+      "name": "棱镜碎片",
+      "description": "战斗奖励掉落的卡牌现在会包括无色牌和其他颜色的牌。",
+      "tier": "SHOP",
+      "tier_label": "商店"
+    },
+    "PureWater": {
+      "name": "至纯之水",
+      "description": "在每场战斗开始时，将一张 奇迹 放入你的手牌。",
+      "tier": "STARTER",
+      "tier_label": "初始"
+    },
+    "Question Card": {
+      "name": "问号牌",
+      "description": "在选奖励牌时，可供选择的牌数增加 1 张。（拾起时同一窗口中的奖励牌不受影响）",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Red Circlet": {
+      "name": "红头环",
+      "description": "看起来非常漂亮。",
+      "tier": "SPECIAL",
+      "tier_label": "事件/特殊"
+    },
+    "Red Mask": {
+      "name": "红面具",
+      "description": "在每场战斗开始时，给予所有敌人 层 虚弱 。",
+      "tier": "SPECIAL",
+      "tier_label": "事件/特殊"
+    },
+    "Red Skull": {
+      "name": "红头骨",
+      "description": "当你的生命值等于或低于 50% 时， 你获得额外 点 力量 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Regal Pillow": {
+      "name": "皇家枕头",
+      "description": "在 休息 时额外回复 点生命。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Ring of the Serpent": {
+      "name": "长蛇戒指",
+      "description": "替换 蛇之戒指 。在你的每个回合开始时，额外抽 1 张牌。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Ring of the Snake": {
+      "name": "蛇之戒指",
+      "description": "在每场战斗开始时，额外抽 张牌。",
+      "tier": "STARTER",
+      "tier_label": "初始"
+    },
+    "Runic Capacitor": {
+      "name": "符文电容器",
+      "description": "每场战斗开始时，获得 3 个额外充能球栏位。",
+      "tier": "SHOP",
+      "tier_label": "商店"
+    },
+    "Runic Cube": {
+      "name": "符文立方体",
+      "description": "每当你失去生命时，抽 张牌。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Runic Dome": {
+      "name": "符文圆顶",
+      "description": "。你无法再看见敌人的 意图 。在每回合开始时获得 [E]",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Runic Pyramid": {
+      "name": "符文金字塔",
+      "description": "你在回合结束时不再自动丢弃所有手牌。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "SacredBark": {
+      "name": "神圣树皮",
+      "description": "药水的效果翻倍。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Self Forming Clay": {
+      "name": "自成型黏土",
+      "description": "每当你在战斗中失去生命，就在下回合获得 点 格挡 。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Shovel": {
+      "name": "铲子",
+      "description": "现在你可以在休息处 挖掘 遗物。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Shuriken": {
+      "name": "手里剑",
+      "description": "你每在同一回合内打出 张 攻击牌 ，获得 点 力量 。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Singing Bowl": {
+      "name": "颂钵",
+      "description": "可以将卡牌奖励转变为 +2 最大生命值。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "SlaversCollar": {
+      "name": "奴隶贩子颈环",
+      "description": "在Boss战与精英战中，你在每回合开始时获得 [E] 。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Sling": {
+      "name": "勇气投石索",
+      "description": "在与精英敌人战斗时，获得 点 力量 。",
+      "tier": "SHOP",
+      "tier_label": "商店"
+    },
+    "Smiling Mask": {
+      "name": "微笑面具",
+      "description": "商人的卡牌移除服务现在价格永远是 金币 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Snake Skull": {
+      "name": "异蛇头骨",
+      "description": "每当你给予敌人 中毒 状态时，额外给予 层 中毒 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Snecko Eye": {
+      "name": "异蛇之眼",
+      "description": "每回合多抽 2 张牌。每场战斗开始时获得 混乱 效果。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Sozu": {
+      "name": "添水",
+      "description": "你无法再获得药水。 在每回合开始时获得 [E] 。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Spirit Poop": {
+      "name": "精灵便便",
+      "description": "不管怎么看都很不舒服。",
+      "tier": "SPECIAL",
+      "tier_label": "事件/特殊"
+    },
+    "SsserpentHead": {
+      "name": "蛇的头",
+      "description": "每次进入？房间时获得 金币 。",
+      "tier": "SPECIAL",
+      "tier_label": "事件/特殊"
+    },
+    "StoneCalendar": {
+      "name": "历石",
+      "description": "在第 回合结束时，对所有敌人造成 点伤害。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Strange Spoon": {
+      "name": "奇怪的勺子",
+      "description": "应该 消耗 的牌在被打出时会有 50% 几率只被丢弃。",
+      "tier": "SHOP",
+      "tier_label": "商店"
+    },
+    "Strawberry": {
+      "name": "草莓",
+      "description": "拾起时，将你的最大生命值提升",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "StrikeDummy": {
+      "name": "打击木偶",
+      "description": "名字中有“打击”的卡牌造成 点额外伤害。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Sundial": {
+      "name": "日晷",
+      "description": "你每洗牌 次，获得 [E] [E] 。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Symbiotic Virus": {
+      "name": "共生病毒",
+      "description": "在每场战斗开始时， 生成 1 个 黑暗 充能球。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "TeardropLocket": {
+      "name": "泪滴吊坠盒",
+      "description": "每场战斗开始时处于 平静 。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Test 1": {
+      "name": "测试遗物 1",
+      "description": "",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Test 2": {
+      "name": "测试遗物 2",
+      "description": "现在观看 弃牌堆 时，卡牌将按顺序排列。",
+      "tier": "",
+      "tier_label": "其他"
+    },
+    "Test 3": {
+      "name": "测试遗物 3",
+      "description": "拾起时， 升级 所有 防御 牌。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Test 4": {
+      "name": "测试遗物 4",
+      "description": "在战斗开始时，将所有 打击 牌的耗能变为 0。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Test 5": {
+      "name": "测试遗物 5",
+      "description": "拾起时，随机 升级 张 技能牌 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Test 6": {
+      "name": "测试遗物 6",
+      "description": "在每回合结束时，你获得额外 格挡 。每 点 格挡 需要你拥有 金币 。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Test 7": {
+      "name": "测试遗物 7",
+      "description": "精英 敌人在被打败时会掉落 2 件 遗物 。",
+      "tier": "",
+      "tier_label": "其他"
+    },
+    "Test 8": {
+      "name": "测试遗物 8",
+      "description": "每回合多抽 2 张牌。每场战斗开始时获得 混乱 效果。",
+      "tier": "",
+      "tier_label": "其他"
+    },
+    "The Courier": {
+      "name": "送货员",
+      "description": "商人的卡牌、遗物和药水不再会卖光，并且所有商品打折 20% 。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "The Specimen": {
+      "name": "生物样本",
+      "description": "每当有敌人死去时，将其身上的 中毒 层数移到一名随机敌人身上。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "TheAbacus": {
+      "name": "算盘",
+      "description": "你每次将抽牌堆洗牌时，获得 点 格挡 。",
+      "tier": "SHOP",
+      "tier_label": "商店"
+    },
+    "Thread and Needle": {
+      "name": "针线",
+      "description": "在每场战斗开始时，获得 层 多层护甲 。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Tingsha": {
+      "name": "铜钹",
+      "description": "你每在你的回合丢弃一张牌，就对一名随机敌人造成 点伤害。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Tiny Chest": {
+      "name": "小宝箱",
+      "description": "每 个 ？ 房间的最后一个必是 宝箱房 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Tiny House": {
+      "name": "小屋子",
+      "description": "拾起时，获得 1 瓶药水。 获得 金币 。 将你的最大生命值提升 。 获得 1 张牌。 随机升级 1 张牌。小小的屋子！",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Toolbox": {
+      "name": "工具箱",
+      "description": "在每场战斗开始时，你可以从 3 张随机无色牌中选择 1 张增加到你的手牌。",
+      "tier": "SHOP",
+      "tier_label": "商店"
+    },
+    "Torii": {
+      "name": "鸟居",
+      "description": "每当你受到小于等于 点的未被格挡 攻击 伤害时，将伤害降低为 1。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Tough Bandages": {
+      "name": "结实绷带",
+      "description": "你每在你的回合丢弃一张牌，就获得 点 格挡 。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Toxic Egg 2": {
+      "name": "毒素之蛋",
+      "description": "每当你获得 技能牌 时，将其 升级 。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Toy Ornithopter": {
+      "name": "玩具扑翼飞机",
+      "description": "你每使用一瓶药水，回复 点生命。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "TungstenRod": {
+      "name": "钨合金棍",
+      "description": "你每次失去生命时，减少失去的生命值 点。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Turnip": {
+      "name": "萝卜",
+      "description": "你不会再被 脆弱 。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "TwistedFunnel": {
+      "name": "扭曲漏斗",
+      "description": "在每场战斗开始时，给予所有敌人 4 层 中毒 。",
+      "tier": "SHOP",
+      "tier_label": "商店"
+    },
+    "Unceasing Top": {
+      "name": "不休陀螺",
+      "description": "在你的回合，当你没有手牌时，抽一张牌。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "Vajra": {
+      "name": "金刚杵",
+      "description": "在每场战斗开始时，获得 点 力量 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "Velvet Choker": {
+      "name": "天鹅绒颈圈",
+      "description": "你每回合不能打出超过 张牌。在每回合开始时获得 [E] 。我只能打出最多",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "VioletLotus": {
+      "name": "紫色莲花",
+      "description": "每次你离开 平静 时，获得一点额外 [E] 。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "War Paint": {
+      "name": "战纹涂料",
+      "description": "拾起时，随机 升级 张 技能牌 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "WarpedTongs": {
+      "name": "弯曲铁钳",
+      "description": "在你的每个回合开始时，随机 升级 一张你的手牌（只影响本场战斗）。",
+      "tier": "SPECIAL",
+      "tier_label": "事件/特殊"
+    },
+    "Whetstone": {
+      "name": "磨刀石",
+      "description": "拾起时，随机 升级 张 攻击牌 。",
+      "tier": "COMMON",
+      "tier_label": "普通"
+    },
+    "White Beast Statue": {
+      "name": "白兽雕像",
+      "description": "战斗结束后必定掉落药水。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "WingedGreaves": {
+      "name": "羽翼之靴",
+      "description": "你在选择下一层的房间时有3次机会可以无视当前的路线。",
+      "tier": "RARE",
+      "tier_label": "稀有"
+    },
+    "WristBlade": {
+      "name": "袖剑",
+      "description": "费用为0的 攻击牌 额外造成 4 点伤害。",
+      "tier": "BOSS",
+      "tier_label": "Boss"
+    },
+    "Yang": {
+      "name": "两仪",
+      "description": "每回合中，你每次打出一张 攻击牌 ，获得 1 点临时 敏捷 。",
+      "tier": "UNCOMMON",
+      "tier_label": "罕见"
+    },
+    "Yin": {
+      "name": "阴",
+      "description": "每回合中，你每次打出一张 技能牌 ，获得 1 点临时 力量 。",
+      "tier": "",
+      "tier_label": "其他"
+    }
+  },
+  "potions": {
+    "Ambrosia": {
+      "name": "仙馔密酒",
+      "description": "进入 神格 姿态 。"
+    },
+    "Ancient Potion": {
+      "name": "先古药水",
+      "description": "获得 层 人工制品 。"
+    },
+    "AttackPotion": {
+      "name": "攻击药水",
+      "description": "从 3 张随机攻击牌中选择 1 张加入你的手牌。这张牌在本回合耗能变为 0 。从 3 张随机攻击牌中选择 1 张，将其加入你的手牌 2 次。这两张牌在本回合耗能变为 0 。"
+    },
+    "BlessingOfTheForge": {
+      "name": "熔炉的祝福",
+      "description": "在本场战斗中升级手牌中的所有牌。"
+    },
+    "Block Potion": {
+      "name": "格挡药水",
+      "description": "获得 点 格挡 。"
+    },
+    "BloodPotion": {
+      "name": "鲜血药水",
+      "description": "回复最大生命值的 % 。"
+    },
+    "BottledMiracle": {
+      "name": "瓶装奇迹",
+      "description": "增加 张 奇迹 到你的手牌。"
+    },
+    "ColorlessPotion": {
+      "name": "无色药水",
+      "description": "从 3 张随机 无色 牌中选择 1 张加入你的手牌。这张牌在本回合耗能变为 0 。从 3 张随机 无色 牌中选择 1 张，将其加入你的手牌 2 次。这两张牌在本回合耗能变为 0 。"
+    },
+    "CultistPotion": {
+      "name": "邪教徒药水",
+      "description": "获得 层 仪式 。"
+    },
+    "CunningPotion": {
+      "name": "狡诈药水",
+      "description": "增加 张 小刀+ 到你的手牌。"
+    },
+    "Dexterity Potion": {
+      "name": "敏捷药水",
+      "description": "获得 点 敏捷 。"
+    },
+    "DistilledChaos": {
+      "name": "精炼混沌",
+      "description": "打出你抽牌堆顶部的 张牌。"
+    },
+    "DuplicationPotion": {
+      "name": "复制药水",
+      "description": "本回合你的下一张牌将被打出两次。本回合你的下两张牌将被打出两次。"
+    },
+    "Elixir": {
+      "name": "不死药",
+      "description": "DEPRECATEDDEPRECATED"
+    },
+    "ElixirPotion": {
+      "name": "万灵药水",
+      "description": "消耗 任意张手牌。"
+    },
+    "Energy Potion": {
+      "name": "能量药水",
+      "description": "获得 点能量。"
+    },
+    "EntropicBrew": {
+      "name": "混沌药水",
+      "description": "在所有空药水栏位中获得随机药水。"
+    },
+    "EssenceOfDarkness": {
+      "name": "暗之精华",
+      "description": "每个充能球栏位 生成 个 黑暗 充能球。"
+    },
+    "EssenceOfSteel": {
+      "name": "钢之精华",
+      "description": "获得 层 多层护甲 。"
+    },
+    "Explosive Potion": {
+      "name": "爆炸药水",
+      "description": "对所有敌人造成 点伤害。"
+    },
+    "FairyPotion": {
+      "name": "瓶中精灵",
+      "description": "当你要被杀死时，免死并回复到最大生命值的 % ，丢弃这瓶药水。"
+    },
+    "FearPotion": {
+      "name": "恐惧药水",
+      "description": "给予 层 易伤 。"
+    },
+    "Fire Potion": {
+      "name": "火焰药水",
+      "description": "造成 点伤害。"
+    },
+    "FocusPotion": {
+      "name": "集中药水",
+      "description": "获得 点 集中 。"
+    },
+    "Fruit Juice": {
+      "name": "果汁",
+      "description": "获得 点最大生命。"
+    },
+    "GamblersBrew": {
+      "name": "赌徒特酿",
+      "description": "丢弃任意张牌，然后抽相同数量的牌。"
+    },
+    "GhostInAJar": {
+      "name": "罐装幽灵",
+      "description": "获得 层 无实体 。"
+    },
+    "Health Potion": {
+      "name": "生命药水",
+      "description": "DEPRECATEDDEPRECATED"
+    },
+    "HeartOfIron": {
+      "name": "铁之心",
+      "description": "获得 层 金属化 。"
+    },
+    "LiquidBronze": {
+      "name": "流动铜液",
+      "description": "获得 点 荆棘 。"
+    },
+    "LiquidMemories": {
+      "name": "液态记忆",
+      "description": "选择弃牌堆中的一张牌放入你的手牌。这张牌在本回合的耗能变为 0 。选择弃牌堆中的 张牌放入你的手牌。它们在本回合的耗能变为 0 。"
+    },
+    "Poison Potion": {
+      "name": "毒药水",
+      "description": "给予 层 中毒 。"
+    },
+    "Potion Slot": {
+      "name": "药水栏",
+      "description": "在战斗中使用药水来获得 增益 或 阻挠 敌人。药水栏"
+    },
+    "PotionOfCapacity": {
+      "name": "扩容药水",
+      "description": "获得 个充能球栏位。"
+    },
+    "PowerPotion": {
+      "name": "能力药水",
+      "description": "从 3 张随机能力牌中选择 1 张加入你的手牌。这张牌在本回合耗能变为 0 。从 3 张随机能力牌中选择 1 张，将其加入你的手牌 2 次。这两张牌在本回合耗能变为 0 。"
+    },
+    "Regen Potion": {
+      "name": "再生药水",
+      "description": "获得 层 再生 。"
+    },
+    "SkillPotion": {
+      "name": "技能药水",
+      "description": "从 3 张随机技能牌中选择 1 张加入你的手牌。这张牌在本回合耗能变为 0 。从 3 张随机技能牌中选择 1 张，将其加入你的手牌 2 次。这两张牌在本回合耗能变为 0 。"
+    },
+    "SmokeBomb": {
+      "name": "烟雾弹",
+      "description": "从一场非Boss战斗中逃离，不获得任何奖励。我被夹击了，无法逃脱！"
+    },
+    "SneckoOil": {
+      "name": "异蛇之油",
+      "description": "抽 张牌。随机化你手牌的耗能。"
+    },
+    "SpeedPotion": {
+      "name": "速度药水",
+      "description": "获得 点 敏捷 。在你的回合结束时，失去 点 敏捷 。"
+    },
+    "StancePotion": {
+      "name": "姿态药水",
+      "description": "进入 平静 或 愤怒 。"
+    },
+    "SteroidPotion": {
+      "name": "类固醇药水",
+      "description": "获得 点 力量 。在你的回合结束时，失去 点 力量 。"
+    },
+    "Strength Potion": {
+      "name": "力量药水",
+      "description": "获得 点 力量 。"
+    },
+    "Swift Potion": {
+      "name": "迅捷药水",
+      "description": "抽 张牌。"
+    },
+    "Weak Potion": {
+      "name": "虚弱药水",
+      "description": "给予 层 虚弱 。"
+    }
+  },
+  "events": {
+    "Accursed Blacksmith": {
+      "name": "邪恶熔炉"
+    },
+    "Addict": {
+      "name": "流浪汉的恳求"
+    },
+    "Back to Basics": {
+      "name": "古老文字"
+    },
+    "Beggar": {
+      "name": "老乞丐"
+    },
+    "Big Fish": {
+      "name": "大鱼"
+    },
+    "Bonfire Elementals": {
+      "name": "篝火精灵"
+    },
+    "Colosseum": {
+      "name": "竞技场"
+    },
+    "Cursed Tome": {
+      "name": "诅咒书本"
+    },
+    "Dead Adventurer": {
+      "name": "冒险者尸体"
+    },
+    "Designer": {
+      "name": "“尖端”设计师"
+    },
+    "Drug Dealer": {
+      "name": "增益研究者"
+    },
+    "Duplicator": {
+      "name": "复制祭坛"
+    },
+    "FaceTrader": {
+      "name": "换脸商"
+    },
+    "Falling": {
+      "name": "坠落"
+    },
+    "Forgotten Altar": {
+      "name": "被遗忘的祭坛"
+    },
+    "Fountain of Cleansing": {
+      "name": "神圣泉水"
+    },
+    "Ghosts": {
+      "name": "幽灵议会"
+    },
+    "Golden Idol": {
+      "name": "金神像"
+    },
+    "Golden Shrine": {
+      "name": "金色神龛"
+    },
+    "Golden Wing": {
+      "name": "翅膀雕像"
+    },
+    "Knowing Skull": {
+      "name": "全知头骨"
+    },
+    "Lab": {
+      "name": "实验室"
+    },
+    "Liars Game": {
+      "name": "蛇～"
+    },
+    "Living Wall": {
+      "name": "活墙壁"
+    },
+    "Masked Bandits": {
+      "name": "蒙面强盗"
+    },
+    "Match and Keep!": {
+      "name": "对对碰！"
+    },
+    "MindBloom": {
+      "name": "心灵绽放"
+    },
+    "Mushrooms": {
+      "name": "蘑菇"
+    },
+    "Mysterious Sphere": {
+      "name": "神秘圆球"
+    },
+    "N'loth": {
+      "name": "恩洛斯"
+    },
+    "Nest": {
+      "name": "巢穴"
+    },
+    "NoteForYourself": {
+      "name": "留给自己的讯息"
+    },
+    "Proceed Screen": {
+      "name": "Proceed Screen"
+    },
+    "Purifier": {
+      "name": "净化"
+    },
+    "Scrap Ooze": {
+      "name": "破烂软泥"
+    },
+    "SecretPortal": {
+      "name": "秘密传送门"
+    },
+    "SensoryStone": {
+      "name": "感知石"
+    },
+    "Shining Light": {
+      "name": "闪耀之光"
+    },
+    "Spire Heart": {
+      "name": "高塔之心"
+    },
+    "The Cleric": {
+      "name": "牧师"
+    },
+    "The Joust": {
+      "name": "长枪决斗"
+    },
+    "The Library": {
+      "name": "大图书馆"
+    },
+    "The Mausoleum": {
+      "name": "陵墓"
+    },
+    "The Moai Head": {
+      "name": "摩艾石像"
+    },
+    "The Woman in Blue": {
+      "name": "蓝衣女子"
+    },
+    "Thinking with Puddles": {
+      "name": "水坑难题"
+    },
+    "Tomb of Lord Red Mask": {
+      "name": "红面具大人之墓"
+    },
+    "Transmorgrifier": {
+      "name": "转化神龛"
+    },
+    "Upgrade Shrine": {
+      "name": "升级神龛"
+    },
+    "Vampires": {
+      "name": "吸血鬼（？）"
+    },
+    "WeMeetAgain": {
+      "name": "我们又见面了！"
+    },
+    "Wheel of Change": {
+      "name": "变化大转盘"
+    },
+    "Winding Halls": {
+      "name": "蜿蜒走廊"
+    },
+    "World of Goop": {
+      "name": "黏液世界"
+    }
+  },
+  "blights": {
+    "Accursed": {
+      "name": "恶咒附身",
+      "description": "每打败一名Boss，获得 张随机 诅咒牌 。恶咒附身！"
+    },
+    "BlightedDurian": {
+      "name": "疫后榴莲",
+      "description": "失去 % 最大生命。"
+    },
+    "DeadlyEnemies": {
+      "name": "荒疫之矛",
+      "description": "敌人造成 % 额外伤害。"
+    },
+    "FullBelly": {
+      "name": "嘴套",
+      "description": "你无法再增加最大生命值。所有回复效果减半。"
+    },
+    "GraspOfShadows": {
+      "name": "阴魂不散",
+      "description": "所有敌人初始拥有 层 无实体 。"
+    },
+    "GrotesqueTrophy": {
+      "name": "可怖奖杯",
+      "description": "拾起时，获得 张 傲慢 。你的傲慢，如此扭曲……"
+    },
+    "MetallicRebirth": {
+      "name": "先古强化",
+      "description": "所有敌人初始拥有 层 人工制品 ， 层 多层护甲 ，和 层 再生 。"
+    },
+    "MimicInfestation": {
+      "name": "遍地宝箱怪",
+      "description": "之后阶段中的宝箱房将被替换为精英敌人。精英敌人不再掉落遗物。"
+    },
+    "Scatterbrain": {
+      "name": "胡思乱想",
+      "description": "每回合抽牌减少 张。走神！"
+    },
+    "TimeMaze": {
+      "name": "时间迷宫",
+      "description": "你每回合不能打出多于 张牌。我只能打出"
+    },
+    "ToughEnemies": {
+      "name": "荒疫之盾",
+      "description": "敌人拥有 % 额外生命。"
+    },
+    "TwistingMind": {
+      "name": "心智扭曲",
+      "description": "你的每回合结束时，将 张随机 状态牌 放置到你的抽牌堆顶端。转化!"
+    },
+    "VoidEssence": {
+      "name": "虚无结晶",
+      "description": "在每回合开始时失去 点 [E] 。"
+    }
+  },
+  "monsters": {
+    "AcidSlime_L": {
+      "name": "酸液史莱姆（大）"
+    },
+    "AcidSlime_M": {
+      "name": "酸液史莱姆（中）"
+    },
+    "AcidSlime_S": {
+      "name": "酸液史莱姆（小）"
+    },
+    "Apology Slime": {
+      "name": "抱歉史莱姆"
+    },
+    "AwakenedOne": {
+      "name": "觉醒者"
+    },
+    "BanditBear": {
+      "name": "熊"
+    },
+    "BanditChild": {
+      "name": "尖尖"
+    },
+    "BanditLeader": {
+      "name": "罗密欧"
+    },
+    "BookOfStabbing": {
+      "name": "扎人的书"
+    },
+    "BronzeAutomaton": {
+      "name": "铜制机械人偶"
+    },
+    "BronzeOrb": {
+      "name": "铜球"
+    },
+    "Byrd": {
+      "name": "异鸟"
+    },
+    "Centurion": {
+      "name": "百夫长"
+    },
+    "Champ": {
+      "name": "第一勇士"
+    },
+    "Chosen": {
+      "name": "被拣选者"
+    },
+    "CorruptHeart": {
+      "name": "腐化之心"
+    },
+    "Cultist": {
+      "name": "邪教徒"
+    },
+    "Dagger": {
+      "name": "匕首"
+    },
+    "Darkling": {
+      "name": "小黑"
+    },
+    "Deca": {
+      "name": "八体"
+    },
+    "Donu": {
+      "name": "甜圈"
+    },
+    "Exploder": {
+      "name": "爆炸机"
+    },
+    "FireOrb": {
+      "name": "烈焰球"
+    },
+    "FlameBruiser": {
+      "name": "烈焰蛮汉"
+    },
+    "FungiBeast": {
+      "name": "真菌兽"
+    },
+    "FuzzyLouseDefensive": {
+      "name": "虱虫"
+    },
+    "FuzzyLouseNormal": {
+      "name": "虱虫"
+    },
+    "GiantHead": {
+      "name": "大脑袋"
+    },
+    "GremlinFat": {
+      "name": "胖地精"
+    },
+    "GremlinLeader": {
+      "name": "地精首领"
+    },
+    "GremlinNob": {
+      "name": "地精大块头"
+    },
+    "GremlinThief": {
+      "name": "卑鄙地精"
+    },
+    "GremlinTsundere": {
+      "name": "持盾地精"
+    },
+    "GremlinWarrior": {
+      "name": "火大地精"
+    },
+    "GremlinWizard": {
+      "name": "地精法师"
+    },
+    "Healer": {
+      "name": "神秘术士"
+    },
+    "Hexaghost": {
+      "name": "六火亡魂"
+    },
+    "HexaghostBody": {
+      "name": ""
+    },
+    "HexaghostOrb": {
+      "name": ""
+    },
+    "JawWorm": {
+      "name": "大颚虫"
+    },
+    "Lagavulin": {
+      "name": "乐加维林"
+    },
+    "Looter": {
+      "name": "抢劫的"
+    },
+    "Maw": {
+      "name": "巨口"
+    },
+    "Mugger": {
+      "name": "打劫的"
+    },
+    "Nemesis": {
+      "name": "天罚"
+    },
+    "Orb Walker": {
+      "name": "圆球行者"
+    },
+    "Puppeteer": {
+      "name": "人偶师"
+    },
+    "Reptomancer": {
+      "name": "拜蛇术士"
+    },
+    "Repulsor": {
+      "name": "反冲机"
+    },
+    "Sentry": {
+      "name": "哨卫"
+    },
+    "Serpent": {
+      "name": "塔内增生组织"
+    },
+    "Shelled Parasite": {
+      "name": "带壳寄生怪"
+    },
+    "SlaverBlue": {
+      "name": "奴隶贩子"
+    },
+    "SlaverBoss": {
+      "name": "奴隶头子"
+    },
+    "SlaverRed": {
+      "name": "奴隶贩子"
+    },
+    "SlimeBoss": {
+      "name": "史莱姆老大"
+    },
+    "SnakePlant": {
+      "name": "蛇花"
+    },
+    "Snecko": {
+      "name": "异蛇"
+    },
+    "SphericGuardian": {
+      "name": "圆球守护者"
+    },
+    "SpikeSlime_L": {
+      "name": "尖刺史莱姆（大）"
+    },
+    "SpikeSlime_M": {
+      "name": "尖刺史莱姆（中）"
+    },
+    "SpikeSlime_S": {
+      "name": "尖刺史莱姆（小）"
+    },
+    "Spiker": {
+      "name": "钉刺机"
+    },
+    "SpireShield": {
+      "name": "高塔之盾"
+    },
+    "SpireSpear": {
+      "name": "高塔之矛"
+    },
+    "TheCollector": {
+      "name": "收藏家"
+    },
+    "TheGuardian": {
+      "name": "守护者"
+    },
+    "TheGuardianOrb": {
+      "name": ""
+    },
+    "TimeEater": {
+      "name": "时间吞噬者"
+    },
+    "TorchHead": {
+      "name": "火炬头"
+    },
+    "Transient": {
+      "name": "倏忽魔"
+    },
+    "WrithingMass": {
+      "name": "扭曲团块"
+    }
+  },
+  "boss_keys": {
+    "GUARDIAN": "守护者",
+    "GHOST": "六火亡魂",
+    "SLIME": "史莱姆老大",
+    "AUTOMATON": "铜制机械人偶",
+    "CHAMP": "第一勇士",
+    "COLLECTOR": "收藏家",
+    "CROW": "觉醒者",
+    "DONUT": "甜圈和八体",
+    "WIZARD": "时间吞噬者"
+  },
+  "achievement_keys": [
+    "ADRENALINE",
+    "AMETHYST",
+    "AMETHYST_PLUS",
+    "ASCEND_0",
+    "ASCEND_10",
+    "ASCEND_20",
+    "AUTOMATON",
+    "BARRICADED",
+    "CATALYST",
+    "CHAMP",
+    "COLLECTOR",
+    "COME_AT_ME",
+    "COMMON_SENSE",
+    "CROW",
+    "DONUT",
+    "EMERALD",
+    "EMERALD_PLUS",
+    "ETERNAL_ONE",
+    "FOCUSED",
+    "GHOST_GUARDIAN",
+    "GUARDIAN",
+    "IMPERVIOUS",
+    "INFINITY",
+    "JAXXED",
+    "LUCKY_DAY",
+    "MINIMALIST",
+    "NEON",
+    "NINJA",
+    "ONE_RELIC",
+    "PERFECT",
+    "PLAGUE",
+    "POWERFUL",
+    "PURITY",
+    "RUBY",
+    "RUBY_PLUS",
+    "SAPPHIRE",
+    "SAPPHIRE_PLUS",
+    "SHAPES",
+    "SHRUG_IT_OFF",
+    "SLIME_BOSS",
+    "SPEED_CLIMBER",
+    "THE_ENDING",
+    "THE_PACT",
+    "TIME_EATER",
+    "TRANSIENT",
+    "YOU_ARE_NOTHING"
+  ],
+  "achievement_names_zhs": [
+    "耸肩无视",
+    "纯净",
+    "来打我啊",
+    "契约",
+    "肾上腺素",
+    "强大",
+    "嗑药",
+    "岿然不动",
+    "铜墙铁壁",
+    "催化剂",
+    "瘟疫",
+    "忍者",
+    "无限",
+    "弱者为何要战斗",
+    "完美",
+    "守护者",
+    "亡魂",
+    "老大",
+    "机械人偶",
+    "收藏家",
+    "第一勇士",
+    "乌鸦",
+    "形状",
+    "时间吞噬者",
+    "红宝石",
+    "绿宝石",
+    "隐藏",
+    "谁会需要遗物？",
+    "快速攀爬者",
+    "进阶0",
+    "进阶10",
+    "极简主义者",
+    "哦！甜甜圈！",
+    "蓝宝石",
+    "平常心",
+    "集中",
+    "霓虹",
+    "能量何用",
+    "今天是个好日子",
+    "倏忽即逝",
+    "进阶20",
+    "红宝石+",
+    "绿宝石+",
+    "蓝宝石+",
+    "终结",
+    "永存者",
+    "紫水晶",
+    "紫水晶+"
+  ]
+}
